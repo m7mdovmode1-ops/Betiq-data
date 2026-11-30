@@ -1,0 +1,321 @@
+{
+ "updated_at": "2026-11-30T00:00:00Z",
+ "leagues": [
+  {
+   "code": "PL",
+   "name": "الدوري الإنجليزي",
+   "matches": [
+    {
+     "kickoff_utc": "2026-12-02T20:15:00Z",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "prob_home": 0.311,
+     "prob_draw": 0.276,
+     "prob_away": 0.413,
+     "xg_home": 1.09,
+     "xg_away": 1.29,
+     "likely_score": "1-1",
+     "prob_over25": 0.503,
+     "prob_btts": 0.54
+    },
+    {
+     "kickoff_utc": "2026-12-02T20:15:00Z",
+     "home": "Bournemouth",
+     "away": "Brighton Hove",
+     "prob_home": 0.374,
+     "prob_draw": 0.259,
+     "prob_away": 0.367,
+     "xg_home": 1.35,
+     "xg_away": 1.34,
+     "likely_score": "1-1",
+     "prob_over25": 0.535,
+     "prob_btts": 0.572
+    },
+    {
+     "kickoff_utc": "2026-12-02T19:30:00Z",
+     "home": "Man City",
+     "away": "Leeds United",
+     "prob_home": 0.56,
+     "prob_draw": 0.233,
+     "prob_away": 0.207,
+     "xg_home": 1.77,
+     "xg_away": 0.98,
+     "likely_score": "1-0",
+     "prob_over25": 0.54,
+     "prob_btts": 0.558
+    },
+    {
+     "kickoff_utc": "2026-12-02T19:30:00Z",
+     "home": "Hull City",
+     "away": "Nottingham",
+     "prob_home": 0.481,
+     "prob_draw": 0.273,
+     "prob_away": 0.245,
+     "xg_home": 1.39,
+     "xg_away": 0.91,
+     "likely_score": "1-0",
+     "prob_over25": 0.494,
+     "prob_btts": 0.523
+    },
+    {
+     "kickoff_utc": "2026-12-02T20:15:00Z",
+     "home": "Newcastle",
+     "away": "Man United",
+     "prob_home": 0.467,
+     "prob_draw": 0.224,
+     "prob_away": 0.309,
+     "xg_home": 1.86,
+     "xg_away": 1.48,
+     "likely_score": "1-1",
+     "prob_over25": 0.593,
+     "prob_btts": 0.624
+    },
+    {
+     "kickoff_utc": "2026-12-02T20:15:00Z",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "prob_home": 0.489,
+     "prob_draw": 0.251,
+     "prob_away": 0.26,
+     "xg_home": 1.58,
+     "xg_away": 1.08,
+     "likely_score": "1-1",
+     "prob_over25": 0.532,
+     "prob_btts": 0.561
+    }
+   ]
+  },
+  {
+   "code": "PD",
+   "name": "الدوري الإسباني",
+   "matches": [
+    {
+     "kickoff_utc": "2026-12-02T20:30:00Z",
+     "home": "Barça",
+     "away": "Atleti",
+     "prob_home": 0.667,
+     "prob_draw": 0.171,
+     "prob_away": 0.161,
+     "xg_home": 2.59,
+     "xg_away": 1.23,
+     "likely_score": "2-1",
+     "prob_over25": 0.63,
+     "prob_btts": 0.625
+    },
+    {
+     "kickoff_utc": "2026-12-02T18:00:00Z",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "prob_home": 0.2,
+     "prob_draw": 0.192,
+     "prob_away": 0.609,
+     "xg_home": 1.29,
+     "xg_away": 2.34,
+     "likely_score": "1-2",
+     "prob_over25": 0.615,
+     "prob_btts": 0.624
+    },
+    {
+     "kickoff_utc": "2026-12-06T13:00:00Z",
+     "home": "Osasuna",
+     "away": "Elche",
+     "prob_home": 0.395,
+     "prob_draw": 0.261,
+     "prob_away": 0.343,
+     "xg_home": 1.37,
+     "xg_away": 1.26,
+     "likely_score": "1-1",
+     "prob_over25": 0.529,
+     "prob_btts": 0.566
+    },
+    {
+     "kickoff_utc": "2026-12-05T15:15:00Z",
+     "home": "Rayo Vallecano",
+     "away": "Levante",
+     "prob_home": 0.486,
+     "prob_draw": 0.256,
+     "prob_away": 0.258,
+     "xg_home": 1.53,
+     "xg_away": 1.05,
+     "likely_score": "1-1",
+     "prob_over25": 0.524,
+     "prob_btts": 0.553
+    },
+    {
+     "kickoff_utc": "2026-12-05T13:00:00Z",
+     "home": "Santander",
+     "away": "Deportivo",
+     "prob_home": 0.465,
+     "prob_draw": 0.215,
+     "prob_away": 0.32,
+     "xg_home": 2.0,
+     "xg_away": 1.64,
+     "likely_score": "1-1",
+     "prob_over25": 0.616,
+     "prob_btts": 0.646
+    }
+   ]
+  },
+  {
+   "code": "BL1",
+   "name": "الدوري الألماني",
+   "matches": [
+    {
+     "kickoff_utc": "2026-12-04T19:30:00Z",
+     "home": "Bayern",
+     "away": "SC Paderborn",
+     "prob_home": 0.831,
+     "prob_draw": 0.104,
+     "prob_away": 0.065,
+     "xg_home": 3.37,
+     "xg_away": 0.92,
+     "likely_score": "3-0",
+     "prob_over25": 0.664,
+     "prob_btts": 0.589
+    },
+    {
+     "kickoff_utc": "2026-12-06T16:30:00Z",
+     "home": "Elversberg",
+     "away": "Stuttgart",
+     "prob_home": 0.325,
+     "prob_draw": 0.214,
+     "prob_away": 0.46,
+     "xg_home": 1.66,
+     "xg_away": 2.0,
+     "likely_score": "1-2",
+     "prob_over25": 0.619,
+     "prob_btts": 0.649
+    },
+    {
+     "kickoff_utc": "2026-12-05T14:30:00Z",
+     "home": "Freiburg",
+     "away": "Hoffenheim",
+     "prob_home": 0.572,
+     "prob_draw": 0.208,
+     "prob_away": 0.22,
+     "xg_home": 2.11,
+     "xg_away": 1.24,
+     "likely_score": "2-1",
+     "prob_over25": 0.593,
+     "prob_btts": 0.61
+    },
+    {
+     "kickoff_utc": "2026-12-05T14:30:00Z",
+     "home": "RB Leipzig",
+     "away": "Mainz",
+     "prob_home": 0.727,
+     "prob_draw": 0.147,
+     "prob_away": 0.125,
+     "xg_home": 2.91,
+     "xg_away": 1.18,
+     "likely_score": "2-1",
+     "prob_over25": 0.649,
+     "prob_btts": 0.625
+    }
+   ]
+  },
+  {
+   "code": "SA",
+   "name": "الدوري الإيطالي",
+   "matches": [
+    {
+     "kickoff_utc": "2026-12-05T17:00:00Z",
+     "home": "Frosinone",
+     "away": "Inter",
+     "prob_home": 0.252,
+     "prob_draw": 0.178,
+     "prob_away": 0.57,
+     "xg_home": 1.84,
+     "xg_away": 2.74,
+     "likely_score": "1-2",
+     "prob_over25": 0.684,
+     "prob_btts": 0.698
+    },
+    {
+     "kickoff_utc": "2026-12-04T19:45:00Z",
+     "home": "Bologna",
+     "away": "Roma",
+     "prob_home": 0.197,
+     "prob_draw": 0.229,
+     "prob_away": 0.574,
+     "xg_home": 0.96,
+     "xg_away": 1.81,
+     "likely_score": "0-1",
+     "prob_over25": 0.543,
+     "prob_btts": 0.557
+    },
+    {
+     "kickoff_utc": "2026-12-05T14:00:00Z",
+     "home": "Monza",
+     "away": "Como 1907",
+     "prob_home": 0.144,
+     "prob_draw": 0.183,
+     "prob_away": 0.673,
+     "xg_home": 0.98,
+     "xg_away": 2.32,
+     "likely_score": "0-2",
+     "prob_over25": 0.589,
+     "prob_btts": 0.579
+    },
+    {
+     "kickoff_utc": "2026-11-30T19:45:00Z",
+     "home": "Cagliari",
+     "away": "Milan",
+     "prob_home": 0.214,
+     "prob_draw": 0.254,
+     "prob_away": 0.532,
+     "xg_home": 0.89,
+     "xg_away": 1.57,
+     "likely_score": "0-1",
+     "prob_over25": 0.511,
+     "prob_btts": 0.533
+    }
+   ]
+  },
+  {
+   "code": "FL1",
+   "name": "الدوري الفرنسي",
+   "matches": [
+    {
+     "kickoff_utc": "2026-12-04T19:45:00Z",
+     "home": "Toulouse",
+     "away": "PSG",
+     "prob_home": 0.226,
+     "prob_draw": 0.229,
+     "prob_away": 0.546,
+     "xg_home": 1.1,
+     "xg_away": 1.83,
+     "likely_score": "1-1",
+     "prob_over25": 0.557,
+     "prob_btts": 0.578
+    },
+    {
+     "kickoff_utc": "2026-12-06T16:15:00Z",
+     "home": "Stade Rennais",
+     "away": "Brest",
+     "prob_home": 0.47,
+     "prob_draw": 0.219,
+     "prob_away": 0.311,
+     "xg_home": 1.94,
+     "xg_away": 1.55,
+     "likely_score": "1-1",
+     "prob_over25": 0.604,
+     "prob_btts": 0.635
+    },
+    {
+     "kickoff_utc": "2026-12-05T19:45:00Z",
+     "home": "Strasbourg",
+     "away": "Lorient",
+     "prob_home": 0.465,
+     "prob_draw": 0.248,
+     "prob_away": 0.287,
+     "xg_home": 1.59,
+     "xg_away": 1.2,
+     "likely_score": "1-1",
+     "prob_over25": 0.544,
+     "prob_btts": 0.576
+    }
+   ]
+  }
+ ]
+}

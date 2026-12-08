@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T18:53:55Z",
+ "updated_at": "2026-12-08T17:57:08Z",
  "leagues": [
   {
    "code": "PL",
@@ -9,7 +9,7 @@
      "kickoff_utc": "2026-12-13T14:00:00Z",
      "home": "Arsenal",
      "away": "Bournemouth",
-     "prob_home": 0.606,
+     "prob_home": 0.605,
      "prob_draw": 0.232,
      "prob_away": 0.163,
      "xg_home": 1.75,
@@ -25,7 +25,7 @@
      "prob_first_away": 0.283,
      "prob_no_goal": 0.08,
      "prob_1x": 0.837,
-     "prob_x2": 0.394,
+     "prob_x2": 0.395,
      "prob_12": 0.768,
      "top_scores": [
       {
@@ -34,7 +34,7 @@
       },
       {
        "score": "2-0",
-       "prob": 0.123
+       "prob": 0.122
       },
       {
        "score": "1-1",
@@ -215,7 +215,7 @@
      "away": "Everton",
      "prob_home": 0.599,
      "prob_draw": 0.237,
-     "prob_away": 0.164,
+     "prob_away": 0.165,
      "xg_home": 1.7,
      "xg_away": 0.76,
      "likely_score": "1-0",
@@ -228,7 +228,7 @@
      "prob_first_home": 0.632,
      "prob_first_away": 0.283,
      "prob_no_goal": 0.085,
-     "prob_1x": 0.836,
+     "prob_1x": 0.835,
      "prob_x2": 0.401,
      "prob_12": 0.763,
      "top_scores": [
@@ -261,54 +261,54 @@
      }
     },
     {
-     "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Sunderland",
-     "away": "Nottingham",
-     "prob_home": 0.346,
-     "prob_draw": 0.304,
-     "prob_away": 0.35,
-     "xg_home": 1.02,
-     "xg_away": 1.03,
-     "likely_score": "1-1",
-     "prob_over25": 0.466,
-     "prob_btts": 0.505,
-     "prob_over15": 0.731,
-     "prob_over35": 0.223,
-     "prob_cs_home": 0.319,
-     "prob_cs_away": 0.325,
-     "prob_first_home": 0.434,
-     "prob_first_away": 0.438,
-     "prob_no_goal": 0.128,
-     "prob_1x": 0.65,
-     "prob_x2": 0.654,
-     "prob_12": 0.696,
+     "kickoff_utc": "2026-12-14T20:00:00Z",
+     "home": "Hull City",
+     "away": "Tottenham",
+     "prob_home": 0.511,
+     "prob_draw": 0.274,
+     "prob_away": 0.215,
+     "xg_home": 1.4,
+     "xg_away": 0.8,
+     "likely_score": "1-0",
+     "prob_over25": 0.484,
+     "prob_btts": 0.507,
+     "prob_over15": 0.743,
+     "prob_over35": 0.244,
+     "prob_cs_home": 0.382,
+     "prob_cs_away": 0.226,
+     "prob_first_home": 0.565,
+     "prob_first_away": 0.324,
+     "prob_no_goal": 0.111,
+     "prob_1x": 0.785,
+     "prob_x2": 0.489,
+     "prob_12": 0.726,
      "top_scores": [
       {
-       "score": "1-1",
-       "prob": 0.135
-      },
-      {
-       "score": "0-1",
-       "prob": 0.132
-      },
-      {
        "score": "1-0",
-       "prob": 0.131
+       "prob": 0.155
+      },
+      {
+       "score": "1-1",
+       "prob": 0.124
+      },
+      {
+       "score": "0-0",
+       "prob": 0.111
       }
      ],
-     "form_home": "WLLDW",
-     "form_away": "DDWLW",
+     "form_home": "WDWWL",
+     "form_away": "DDWWL",
      "table_home": {
-      "pos": 18,
-      "pts": 12,
+      "pos": 9,
+      "pts": 21,
       "played": 14,
-      "gd": -11
+      "gd": 5
      },
      "table_away": {
-      "pos": 15,
-      "pts": 14,
+      "pos": 10,
+      "pts": 20,
       "played": 14,
-      "gd": -5
+      "gd": 3
      }
     }
    ]
@@ -321,36 +321,36 @@
      "kickoff_utc": "2026-12-13T20:00:00Z",
      "home": "Real Madrid",
      "away": "Osasuna",
-     "prob_home": 0.772,
+     "prob_home": 0.774,
      "prob_draw": 0.149,
-     "prob_away": 0.079,
+     "prob_away": 0.077,
      "xg_home": 2.47,
-     "xg_away": 0.66,
+     "xg_away": 0.65,
      "likely_score": "2-0",
-     "prob_over25": 0.575,
-     "prob_btts": 0.52,
-     "prob_over15": 0.805,
-     "prob_over35": 0.369,
-     "prob_cs_home": 0.431,
+     "prob_over25": 0.574,
+     "prob_btts": 0.518,
+     "prob_over15": 0.804,
+     "prob_over35": 0.368,
+     "prob_cs_home": 0.434,
      "prob_cs_away": 0.083,
-     "prob_first_home": 0.756,
-     "prob_first_away": 0.201,
+     "prob_first_home": 0.757,
+     "prob_first_away": 0.199,
      "prob_no_goal": 0.044,
-     "prob_1x": 0.921,
-     "prob_x2": 0.228,
+     "prob_1x": 0.923,
+     "prob_x2": 0.226,
      "prob_12": 0.851,
      "top_scores": [
       {
        "score": "2-0",
-       "prob": 0.134
+       "prob": 0.135
       },
       {
        "score": "3-0",
-       "prob": 0.11
+       "prob": 0.111
       },
       {
        "score": "1-0",
-       "prob": 0.108
+       "prob": 0.109
       }
      ],
      "form_home": "DWLWW",
@@ -369,35 +369,86 @@
      }
     },
     {
+     "kickoff_utc": "2026-12-12T17:30:00Z",
+     "home": "Málaga",
+     "away": "Barça",
+     "prob_home": 0.036,
+     "prob_draw": 0.068,
+     "prob_away": 0.896,
+     "xg_home": 0.84,
+     "xg_away": 3.99,
+     "likely_score": "0-3",
+     "prob_over25": 0.7,
+     "prob_btts": 0.577,
+     "prob_over15": 0.88,
+     "prob_over35": 0.562,
+     "prob_cs_home": 0.039,
+     "prob_cs_away": 0.389,
+     "prob_first_home": 0.172,
+     "prob_first_away": 0.82,
+     "prob_no_goal": 0.008,
+     "prob_1x": 0.104,
+     "prob_x2": 0.964,
+     "prob_12": 0.932,
+     "top_scores": [
+      {
+       "score": "0-3",
+       "prob": 0.085
+      },
+      {
+       "score": "0-4",
+       "prob": 0.085
+      },
+      {
+       "score": "1-3",
+       "prob": 0.072
+      }
+     ],
+     "form_home": "LLLLL",
+     "form_away": "WWWWW",
+     "table_home": {
+      "pos": 20,
+      "pts": 5,
+      "played": 15,
+      "gd": -21
+     },
+     "table_away": {
+      "pos": 1,
+      "pts": 45,
+      "played": 16,
+      "gd": 44
+     }
+    },
+    {
      "kickoff_utc": "2026-12-13T13:00:00Z",
      "home": "Atleti",
      "away": "Valencia",
-     "prob_home": 0.641,
+     "prob_home": 0.642,
      "prob_draw": 0.205,
-     "prob_away": 0.155,
+     "prob_away": 0.153,
      "xg_home": 2.03,
      "xg_away": 0.88,
      "likely_score": "2-0",
      "prob_over25": 0.555,
-     "prob_btts": 0.553,
+     "prob_btts": 0.552,
      "prob_over15": 0.792,
      "prob_over35": 0.341,
-     "prob_cs_home": 0.358,
+     "prob_cs_home": 0.36,
      "prob_cs_away": 0.125,
-     "prob_first_home": 0.659,
-     "prob_first_away": 0.286,
-     "prob_no_goal": 0.054,
-     "prob_1x": 0.845,
-     "prob_x2": 0.359,
+     "prob_first_home": 0.661,
+     "prob_first_away": 0.285,
+     "prob_no_goal": 0.055,
+     "prob_1x": 0.847,
+     "prob_x2": 0.358,
      "prob_12": 0.795,
      "top_scores": [
       {
        "score": "2-0",
-       "prob": 0.112
+       "prob": 0.113
       },
       {
        "score": "1-0",
-       "prob": 0.11
+       "prob": 0.111
       },
       {
        "score": "2-1",
@@ -420,26 +471,77 @@
      }
     },
     {
+     "kickoff_utc": "2026-12-11T20:00:00Z",
+     "home": "Elche",
+     "away": "Sevilla FC",
+     "prob_home": 0.395,
+     "prob_draw": 0.243,
+     "prob_away": 0.362,
+     "xg_home": 1.53,
+     "xg_away": 1.46,
+     "likely_score": "1-1",
+     "prob_over25": 0.562,
+     "prob_btts": 0.598,
+     "prob_over15": 0.796,
+     "prob_over35": 0.351,
+     "prob_cs_home": 0.232,
+     "prob_cs_away": 0.2,
+     "prob_first_home": 0.487,
+     "prob_first_away": 0.463,
+     "prob_no_goal": 0.05,
+     "prob_1x": 0.638,
+     "prob_x2": 0.605,
+     "prob_12": 0.757,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.112
+      },
+      {
+       "score": "2-1",
+       "prob": 0.086
+      },
+      {
+       "score": "1-2",
+       "prob": 0.082
+      }
+     ],
+     "form_home": "LLDLL",
+     "form_away": "WWDDL",
+     "table_home": {
+      "pos": 19,
+      "pts": 11,
+      "played": 15,
+      "gd": -9
+     },
+     "table_away": {
+      "pos": 5,
+      "pts": 25,
+      "played": 15,
+      "gd": 5
+     }
+    },
+    {
      "kickoff_utc": "2026-12-09T19:00:00Z",
      "home": "Rayo Vallecano",
      "away": "Athletic",
-     "prob_home": 0.423,
+     "prob_home": 0.427,
      "prob_draw": 0.273,
-     "prob_away": 0.304,
+     "prob_away": 0.3,
      "xg_home": 1.33,
-     "xg_away": 1.08,
+     "xg_away": 1.07,
      "likely_score": "1-1",
-     "prob_over25": 0.507,
-     "prob_btts": 0.542,
-     "prob_over15": 0.759,
-     "prob_over35": 0.274,
-     "prob_cs_home": 0.306,
-     "prob_cs_away": 0.242,
-     "prob_first_home": 0.501,
-     "prob_first_away": 0.409,
+     "prob_over25": 0.506,
+     "prob_btts": 0.541,
+     "prob_over15": 0.758,
+     "prob_over35": 0.273,
+     "prob_cs_home": 0.309,
+     "prob_cs_away": 0.24,
+     "prob_first_home": 0.505,
+     "prob_first_away": 0.405,
      "prob_no_goal": 0.09,
-     "prob_1x": 0.696,
-     "prob_x2": 0.577,
+     "prob_1x": 0.7,
+     "prob_x2": 0.573,
      "prob_12": 0.727,
      "top_scores": [
       {
@@ -448,7 +550,7 @@
       },
       {
        "score": "1-0",
-       "prob": 0.119
+       "prob": 0.12
       },
       {
        "score": "0-1",
@@ -468,108 +570,6 @@
       "pts": 20,
       "played": 14,
       "gd": 4
-     }
-    },
-    {
-     "kickoff_utc": "2026-12-12T13:00:00Z",
-     "home": "Levante",
-     "away": "Alavés",
-     "prob_home": 0.388,
-     "prob_draw": 0.251,
-     "prob_away": 0.361,
-     "xg_home": 1.45,
-     "xg_away": 1.39,
-     "likely_score": "1-1",
-     "prob_over25": 0.548,
-     "prob_btts": 0.585,
-     "prob_over15": 0.787,
-     "prob_over35": 0.331,
-     "prob_cs_home": 0.244,
-     "prob_cs_away": 0.216,
-     "prob_first_home": 0.481,
-     "prob_first_away": 0.461,
-     "prob_no_goal": 0.059,
-     "prob_1x": 0.639,
-     "prob_x2": 0.612,
-     "prob_12": 0.749,
-     "top_scores": [
-      {
-       "score": "1-1",
-       "prob": 0.118
-      },
-      {
-       "score": "2-1",
-       "prob": 0.085
-      },
-      {
-       "score": "1-0",
-       "prob": 0.085
-      }
-     ],
-     "form_home": "LLDDL",
-     "form_away": "DWWDL",
-     "table_home": {
-      "pos": 18,
-      "pts": 12,
-      "played": 15,
-      "gd": -8
-     },
-     "table_away": {
-      "pos": 9,
-      "pts": 20,
-      "played": 15,
-      "gd": 1
-     }
-    },
-    {
-     "kickoff_utc": "2026-12-12T20:00:00Z",
-     "home": "Real Betis",
-     "away": "Santander",
-     "prob_home": 0.696,
-     "prob_draw": 0.155,
-     "prob_away": 0.15,
-     "xg_home": 2.91,
-     "xg_away": 1.34,
-     "likely_score": "2-1",
-     "prob_over25": 0.661,
-     "prob_btts": 0.647,
-     "prob_over15": 0.858,
-     "prob_over35": 0.501,
-     "prob_cs_home": 0.253,
-     "prob_cs_away": 0.056,
-     "prob_first_home": 0.675,
-     "prob_first_away": 0.311,
-     "prob_no_goal": 0.014,
-     "prob_1x": 0.85,
-     "prob_x2": 0.304,
-     "prob_12": 0.845,
-     "top_scores": [
-      {
-       "score": "2-1",
-       "prob": 0.081
-      },
-      {
-       "score": "3-1",
-       "prob": 0.079
-      },
-      {
-       "score": "2-0",
-       "prob": 0.061
-      }
-     ],
-     "form_home": "WLDWW",
-     "form_away": "LWWWL",
-     "table_home": {
-      "pos": 4,
-      "pts": 30,
-      "played": 15,
-      "gd": 5
-     },
-     "table_away": {
-      "pos": 10,
-      "pts": 20,
-      "played": 15,
-      "gd": -11
      }
     }
    ]
@@ -792,24 +792,24 @@
      "kickoff_utc": "2026-12-13T11:30:00Z",
      "home": "Lazio",
      "away": "Roma",
-     "prob_home": 0.292,
-     "prob_draw": 0.251,
-     "prob_away": 0.457,
+     "prob_home": 0.294,
+     "prob_draw": 0.252,
+     "prob_away": 0.454,
      "xg_home": 1.19,
-     "xg_away": 1.55,
+     "xg_away": 1.54,
      "likely_score": "1-1",
-     "prob_over25": 0.54,
-     "prob_btts": 0.573,
-     "prob_over15": 0.782,
-     "prob_over35": 0.319,
-     "prob_cs_home": 0.216,
+     "prob_over25": 0.539,
+     "prob_btts": 0.572,
+     "prob_over15": 0.781,
+     "prob_over35": 0.318,
+     "prob_cs_home": 0.218,
      "prob_cs_away": 0.276,
-     "prob_first_home": 0.406,
-     "prob_first_away": 0.53,
-     "prob_no_goal": 0.064,
-     "prob_1x": 0.543,
-     "prob_x2": 0.708,
-     "prob_12": 0.749,
+     "prob_first_home": 0.407,
+     "prob_first_away": 0.528,
+     "prob_no_goal": 0.065,
+     "prob_1x": 0.546,
+     "prob_x2": 0.706,
+     "prob_12": 0.748,
      "top_scores": [
       {
        "score": "1-1",
@@ -843,32 +843,32 @@
      "kickoff_utc": "2026-12-13T19:45:00Z",
      "home": "Napoli",
      "away": "Milan",
-     "prob_home": 0.368,
-     "prob_draw": 0.283,
-     "prob_away": 0.349,
+     "prob_home": 0.37,
+     "prob_draw": 0.284,
+     "prob_away": 0.346,
      "xg_home": 1.17,
      "xg_away": 1.13,
      "likely_score": "1-1",
-     "prob_over25": 0.495,
-     "prob_btts": 0.533,
+     "prob_over25": 0.494,
+     "prob_btts": 0.532,
      "prob_over15": 0.751,
-     "prob_over35": 0.259,
-     "prob_cs_home": 0.295,
-     "prob_cs_away": 0.281,
-     "prob_first_home": 0.457,
-     "prob_first_away": 0.443,
+     "prob_over35": 0.258,
+     "prob_cs_home": 0.297,
+     "prob_cs_away": 0.28,
+     "prob_first_home": 0.459,
+     "prob_first_away": 0.44,
      "prob_no_goal": 0.1,
-     "prob_1x": 0.651,
-     "prob_x2": 0.632,
-     "prob_12": 0.717,
+     "prob_1x": 0.654,
+     "prob_x2": 0.63,
+     "prob_12": 0.716,
      "top_scores": [
       {
        "score": "1-1",
-       "prob": 0.132
+       "prob": 0.133
       },
       {
        "score": "1-0",
-       "prob": 0.117
+       "prob": 0.118
       },
       {
        "score": "0-1",
@@ -894,32 +894,32 @@
      "kickoff_utc": "2026-12-12T19:45:00Z",
      "home": "Como 1907",
      "away": "Bologna",
-     "prob_home": 0.559,
+     "prob_home": 0.561,
      "prob_draw": 0.258,
-     "prob_away": 0.183,
+     "prob_away": 0.181,
      "xg_home": 1.53,
-     "xg_away": 0.75,
+     "xg_away": 0.74,
      "likely_score": "1-0",
-     "prob_over25": 0.492,
+     "prob_over25": 0.491,
      "prob_btts": 0.505,
      "prob_over15": 0.749,
      "prob_over35": 0.255,
-     "prob_cs_home": 0.399,
+     "prob_cs_home": 0.401,
      "prob_cs_away": 0.2,
-     "prob_first_home": 0.602,
-     "prob_first_away": 0.295,
+     "prob_first_home": 0.604,
+     "prob_first_away": 0.293,
      "prob_no_goal": 0.103,
-     "prob_1x": 0.817,
-     "prob_x2": 0.441,
+     "prob_1x": 0.819,
+     "prob_x2": 0.439,
      "prob_12": 0.742,
      "top_scores": [
       {
        "score": "1-0",
-       "prob": 0.157
+       "prob": 0.158
       },
       {
        "score": "2-0",
-       "prob": 0.12
+       "prob": 0.121
       },
       {
        "score": "1-1",
@@ -945,24 +945,24 @@
      "kickoff_utc": "2026-12-13T14:00:00Z",
      "home": "Inter",
      "away": "Torino",
-     "prob_home": 0.778,
-     "prob_draw": 0.127,
-     "prob_away": 0.095,
+     "prob_home": 0.78,
+     "prob_draw": 0.126,
+     "prob_away": 0.094,
      "xg_home": 3.14,
-     "xg_away": 1.08,
+     "xg_away": 1.07,
      "likely_score": "3-1",
      "prob_over25": 0.659,
-     "prob_btts": 0.613,
+     "prob_btts": 0.612,
      "prob_over15": 0.857,
      "prob_over35": 0.497,
-     "prob_cs_home": 0.308,
+     "prob_cs_home": 0.31,
      "prob_cs_away": 0.045,
-     "prob_first_home": 0.733,
-     "prob_first_away": 0.252,
+     "prob_first_home": 0.735,
+     "prob_first_away": 0.25,
      "prob_no_goal": 0.015,
-     "prob_1x": 0.905,
-     "prob_x2": 0.222,
-     "prob_12": 0.873,
+     "prob_1x": 0.906,
+     "prob_x2": 0.22,
+     "prob_12": 0.874,
      "top_scores": [
       {
        "score": "3-1",
@@ -970,11 +970,11 @@
       },
       {
        "score": "2-1",
-       "prob": 0.079
+       "prob": 0.078
       },
       {
        "score": "3-0",
-       "prob": 0.076
+       "prob": 0.077
       }
      ],
      "form_home": "DWDWL",
@@ -1012,7 +1012,7 @@
      "prob_btts": 0.543,
      "prob_over15": 0.781,
      "prob_over35": 0.317,
-     "prob_cs_home": 0.365,
+     "prob_cs_home": 0.364,
      "prob_cs_away": 0.145,
      "prob_first_home": 0.641,
      "prob_first_away": 0.294,

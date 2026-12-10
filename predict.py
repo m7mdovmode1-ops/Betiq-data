@@ -16,6 +16,7 @@ API = "https://api.football-data.org/v4/competitions/{code}/matches"
 HALF_LIFE_DAYS = 240
 PRIOR = 4.0
 WINDOW_DAYS = 7
+RESULTS_DAYS = 21  # finished matches published so the app can score the user's picks
 
 # Logistic recalibration (intercept, slope) per market, fitted on earlier matches and
 # checked on later ones. A market that is not listed is used as the model gives it.
@@ -214,12 +215,18 @@ def main():
         data = fetch_all(list(cfg), season_years(now))
     rows = flatten(data)
 
-    out = {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "leagues": []}
+    out = {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "leagues": [], "results": []}
     for code, c in cfg.items():
         ms = [r for r in rows if r["league"] == code]
         done = [r for r in ms if r["status"] == "FINISHED" and r["hg"] is not None and r["date"] < now]
         window = [r for r in ms if r["status"] in ("TIMED", "SCHEDULED")
                   and now <= r["date"] <= now + timedelta(days=WINDOW_DAYS)]
+        for r in done:
+            if r["date"] >= now - timedelta(days=RESULTS_DAYS):
+                out["results"].append({
+                    "league": code, "kickoff_utc": r["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "home": r["home"], "away": r["away"],
+                    "home_goals": r["hg"], "away_goals": r["ag"]})
         if len(done) < 100:
             print(f"{code}: not enough history ({len(done)}), skipped", file=sys.stderr)
             continue

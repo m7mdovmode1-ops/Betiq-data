@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T23:07:32Z",
+ "updated_at": "2026-12-11T23:23:23Z",
  "leagues": [
   {
    "code": "PL",
@@ -824,23 +824,23 @@
      "away": "Roma",
      "logo_home": "https://crests.football-data.org/110.png",
      "logo_away": "https://crests.football-data.org/100.png",
-     "prob_home": 0.293,
+     "prob_home": 0.294,
      "prob_draw": 0.252,
-     "prob_away": 0.456,
+     "prob_away": 0.454,
      "xg_home": 1.19,
-     "xg_away": 1.55,
+     "xg_away": 1.54,
      "likely_score": "1-1",
      "prob_over25": 0.539,
      "prob_btts": 0.572,
      "prob_over15": 0.781,
      "prob_over35": 0.318,
-     "prob_cs_home": 0.217,
-     "prob_cs_away": 0.276,
+     "prob_cs_home": 0.218,
+     "prob_cs_away": 0.275,
      "prob_first_home": 0.407,
-     "prob_first_away": 0.529,
+     "prob_first_away": 0.528,
      "prob_no_goal": 0.065,
-     "prob_1x": 0.544,
-     "prob_x2": 0.707,
+     "prob_1x": 0.546,
+     "prob_x2": 0.706,
      "prob_12": 0.748,
      "top_scores": [
       {
@@ -877,23 +877,23 @@
      "away": "Milan",
      "logo_home": "https://crests.football-data.org/113.png",
      "logo_away": "https://crests.football-data.org/98.png",
-     "prob_home": 0.369,
+     "prob_home": 0.37,
      "prob_draw": 0.284,
-     "prob_away": 0.347,
+     "prob_away": 0.346,
      "xg_home": 1.17,
      "xg_away": 1.13,
      "likely_score": "1-1",
-     "prob_over25": 0.494,
-     "prob_btts": 0.532,
+     "prob_over25": 0.495,
+     "prob_btts": 0.533,
      "prob_over15": 0.751,
-     "prob_over35": 0.258,
+     "prob_over35": 0.259,
      "prob_cs_home": 0.296,
-     "prob_cs_away": 0.281,
-     "prob_first_home": 0.458,
-     "prob_first_away": 0.441,
-     "prob_no_goal": 0.101,
-     "prob_1x": 0.653,
-     "prob_x2": 0.631,
+     "prob_cs_away": 0.28,
+     "prob_first_home": 0.459,
+     "prob_first_away": 0.44,
+     "prob_no_goal": 0.1,
+     "prob_1x": 0.654,
+     "prob_x2": 0.63,
      "prob_12": 0.716,
      "top_scores": [
       {
@@ -930,24 +930,24 @@
      "away": "Bologna",
      "logo_home": "https://crests.football-data.org/7397.png",
      "logo_away": "https://crests.football-data.org/103.png",
-     "prob_home": 0.559,
-     "prob_draw": 0.259,
-     "prob_away": 0.182,
-     "xg_home": 1.52,
+     "prob_home": 0.56,
+     "prob_draw": 0.258,
+     "prob_away": 0.181,
+     "xg_home": 1.53,
      "xg_away": 0.74,
      "likely_score": "1-0",
-     "prob_over25": 0.491,
+     "prob_over25": 0.492,
      "prob_btts": 0.505,
-     "prob_over15": 0.748,
-     "prob_over35": 0.254,
+     "prob_over15": 0.749,
+     "prob_over35": 0.255,
      "prob_cs_home": 0.401,
-     "prob_cs_away": 0.201,
-     "prob_first_home": 0.602,
-     "prob_first_away": 0.294,
+     "prob_cs_away": 0.2,
+     "prob_first_home": 0.603,
+     "prob_first_away": 0.293,
      "prob_no_goal": 0.103,
-     "prob_1x": 0.818,
-     "prob_x2": 0.441,
-     "prob_12": 0.741,
+     "prob_1x": 0.819,
+     "prob_x2": 0.44,
+     "prob_12": 0.742,
      "top_scores": [
       {
        "score": "1-0",
@@ -983,24 +983,24 @@
      "away": "Torino",
      "logo_home": "https://crests.football-data.org/108.png",
      "logo_away": "https://crests.football-data.org/586.png",
-     "prob_home": 0.778,
-     "prob_draw": 0.127,
-     "prob_away": 0.095,
-     "xg_home": 3.13,
+     "prob_home": 0.78,
+     "prob_draw": 0.126,
+     "prob_away": 0.094,
+     "xg_home": 3.14,
      "xg_away": 1.07,
      "likely_score": "3-1",
-     "prob_over25": 0.658,
-     "prob_btts": 0.611,
-     "prob_over15": 0.856,
-     "prob_over35": 0.496,
+     "prob_over25": 0.659,
+     "prob_btts": 0.612,
+     "prob_over15": 0.857,
+     "prob_over35": 0.497,
      "prob_cs_home": 0.31,
      "prob_cs_away": 0.045,
-     "prob_first_home": 0.734,
-     "prob_first_away": 0.251,
+     "prob_first_home": 0.735,
+     "prob_first_away": 0.25,
      "prob_no_goal": 0.015,
-     "prob_1x": 0.905,
-     "prob_x2": 0.222,
-     "prob_12": 0.873,
+     "prob_1x": 0.906,
+     "prob_x2": 0.22,
+     "prob_12": 0.874,
      "top_scores": [
       {
        "score": "3-1",
@@ -1008,7 +1008,7 @@
       },
       {
        "score": "2-1",
-       "prob": 0.079
+       "prob": 0.078
       },
       {
        "score": "3-0",
@@ -1204,6 +1204,8 @@
    "kickoff_utc": "2026-11-21T12:30:00Z",
    "home": "Man City",
    "away": "Fulham",
+   "logo_home": "https://crests.football-data.org/65.png",
+   "logo_away": "https://crests.football-data.org/63.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1212,6 +1214,8 @@
    "kickoff_utc": "2026-11-21T15:00:00Z",
    "home": "Chelsea",
    "away": "Leeds United",
+   "logo_home": "https://crests.football-data.org/61.png",
+   "logo_away": "https://crests.football-data.org/341.png",
    "home_goals": 1,
    "away_goals": 4
   },
@@ -1220,6 +1224,8 @@
    "kickoff_utc": "2026-11-21T15:00:00Z",
    "home": "Aston Villa",
    "away": "Sunderland",
+   "logo_home": "https://crests.football-data.org/58.png",
+   "logo_away": "https://crests.football-data.org/71.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1228,6 +1234,8 @@
    "kickoff_utc": "2026-11-21T15:00:00Z",
    "home": "Bournemouth",
    "away": "Nottingham",
+   "logo_home": "https://crests.football-data.org/bournemouth.png",
+   "logo_away": "https://crests.football-data.org/351.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1236,6 +1244,8 @@
    "kickoff_utc": "2026-11-21T15:00:00Z",
    "home": "Tottenham",
    "away": "Ipswich Town",
+   "logo_home": "https://crests.football-data.org/73.png",
+   "logo_away": "https://crests.football-data.org/349.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1244,6 +1254,8 @@
    "kickoff_utc": "2026-11-21T15:00:00Z",
    "home": "Coventry City",
    "away": "Crystal Palace",
+   "logo_home": "https://crests.football-data.org/1076.png",
+   "logo_away": "https://crests.football-data.org/354.png",
    "home_goals": 3,
    "away_goals": 2
   },
@@ -1252,6 +1264,8 @@
    "kickoff_utc": "2026-11-21T17:30:00Z",
    "home": "Newcastle",
    "away": "Arsenal",
+   "logo_home": "https://crests.football-data.org/67.png",
+   "logo_away": "https://crests.football-data.org/57.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1260,6 +1274,8 @@
    "kickoff_utc": "2026-11-22T14:00:00Z",
    "home": "Hull City",
    "away": "Brighton Hove",
+   "logo_home": "https://crests.football-data.org/322.png",
+   "logo_away": "https://crests.football-data.org/397.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1268,6 +1284,8 @@
    "kickoff_utc": "2026-11-22T16:30:00Z",
    "home": "Liverpool",
    "away": "Man United",
+   "logo_home": "https://crests.football-data.org/64.png",
+   "logo_away": "https://crests.football-data.org/66.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -1276,6 +1294,8 @@
    "kickoff_utc": "2026-11-23T20:00:00Z",
    "home": "Brentford",
    "away": "Everton",
+   "logo_home": "https://crests.football-data.org/402.png",
+   "logo_away": "https://crests.football-data.org/62.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -1284,6 +1304,8 @@
    "kickoff_utc": "2026-11-27T20:00:00Z",
    "home": "Nottingham",
    "away": "Chelsea",
+   "logo_home": "https://crests.football-data.org/351.png",
+   "logo_away": "https://crests.football-data.org/61.png",
    "home_goals": 3,
    "away_goals": 2
   },
@@ -1292,6 +1314,8 @@
    "kickoff_utc": "2026-11-28T15:00:00Z",
    "home": "Leeds United",
    "away": "Coventry City",
+   "logo_home": "https://crests.football-data.org/341.png",
+   "logo_away": "https://crests.football-data.org/1076.png",
    "home_goals": 3,
    "away_goals": 0
   },
@@ -1300,6 +1324,8 @@
    "kickoff_utc": "2026-11-28T15:00:00Z",
    "home": "Man United",
    "away": "Brentford",
+   "logo_home": "https://crests.football-data.org/66.png",
+   "logo_away": "https://crests.football-data.org/402.png",
    "home_goals": 0,
    "away_goals": 4
   },
@@ -1308,6 +1334,8 @@
    "kickoff_utc": "2026-11-28T17:30:00Z",
    "home": "Ipswich Town",
    "away": "Aston Villa",
+   "logo_home": "https://crests.football-data.org/349.png",
+   "logo_away": "https://crests.football-data.org/58.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1316,6 +1344,8 @@
    "kickoff_utc": "2026-11-29T12:00:00Z",
    "home": "Everton",
    "away": "Liverpool",
+   "logo_home": "https://crests.football-data.org/62.png",
+   "logo_away": "https://crests.football-data.org/64.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1324,6 +1354,8 @@
    "kickoff_utc": "2026-11-29T14:05:00Z",
    "home": "Fulham",
    "away": "Bournemouth",
+   "logo_home": "https://crests.football-data.org/63.png",
+   "logo_away": "https://crests.football-data.org/bournemouth.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -1332,6 +1364,8 @@
    "kickoff_utc": "2026-11-29T14:05:00Z",
    "home": "Brighton Hove",
    "away": "Newcastle",
+   "logo_home": "https://crests.football-data.org/397.png",
+   "logo_away": "https://crests.football-data.org/67.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1340,6 +1374,8 @@
    "kickoff_utc": "2026-11-29T14:05:00Z",
    "home": "Sunderland",
    "away": "Tottenham",
+   "logo_home": "https://crests.football-data.org/71.png",
+   "logo_away": "https://crests.football-data.org/73.png",
    "home_goals": 0,
    "away_goals": 2
   },
@@ -1348,6 +1384,8 @@
    "kickoff_utc": "2026-11-29T14:05:00Z",
    "home": "Crystal Palace",
    "away": "Hull City",
+   "logo_home": "https://crests.football-data.org/354.png",
+   "logo_away": "https://crests.football-data.org/322.png",
    "home_goals": 2,
    "away_goals": 3
   },
@@ -1356,6 +1394,8 @@
    "kickoff_utc": "2026-11-29T16:30:00Z",
    "home": "Arsenal",
    "away": "Man City",
+   "logo_home": "https://crests.football-data.org/57.png",
+   "logo_away": "https://crests.football-data.org/65.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1364,6 +1404,8 @@
    "kickoff_utc": "2026-12-01T20:00:00Z",
    "home": "Coventry City",
    "away": "Ipswich Town",
+   "logo_home": "https://crests.football-data.org/1076.png",
+   "logo_away": "https://crests.football-data.org/349.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1372,6 +1414,8 @@
    "kickoff_utc": "2026-12-02T19:30:00Z",
    "home": "Liverpool",
    "away": "Sunderland",
+   "logo_home": "https://crests.football-data.org/64.png",
+   "logo_away": "https://crests.football-data.org/71.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1380,6 +1424,8 @@
    "kickoff_utc": "2026-12-02T19:30:00Z",
    "home": "Hull City",
    "away": "Nottingham",
+   "logo_home": "https://crests.football-data.org/322.png",
+   "logo_away": "https://crests.football-data.org/351.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1388,6 +1434,8 @@
    "kickoff_utc": "2026-12-02T19:30:00Z",
    "home": "Chelsea",
    "away": "Crystal Palace",
+   "logo_home": "https://crests.football-data.org/61.png",
+   "logo_away": "https://crests.football-data.org/354.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1396,6 +1444,8 @@
    "kickoff_utc": "2026-12-02T19:30:00Z",
    "home": "Man City",
    "away": "Leeds United",
+   "logo_home": "https://crests.football-data.org/65.png",
+   "logo_away": "https://crests.football-data.org/341.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1404,6 +1454,8 @@
    "kickoff_utc": "2026-12-02T20:15:00Z",
    "home": "Aston Villa",
    "away": "Everton",
+   "logo_home": "https://crests.football-data.org/58.png",
+   "logo_away": "https://crests.football-data.org/62.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1412,6 +1464,8 @@
    "kickoff_utc": "2026-12-02T20:15:00Z",
    "home": "Brentford",
    "away": "Arsenal",
+   "logo_home": "https://crests.football-data.org/402.png",
+   "logo_away": "https://crests.football-data.org/57.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1420,6 +1474,8 @@
    "kickoff_utc": "2026-12-02T20:15:00Z",
    "home": "Newcastle",
    "away": "Man United",
+   "logo_home": "https://crests.football-data.org/67.png",
+   "logo_away": "https://crests.football-data.org/66.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1428,6 +1484,8 @@
    "kickoff_utc": "2026-12-02T20:15:00Z",
    "home": "Bournemouth",
    "away": "Brighton Hove",
+   "logo_home": "https://crests.football-data.org/bournemouth.png",
+   "logo_away": "https://crests.football-data.org/397.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1436,6 +1494,8 @@
    "kickoff_utc": "2026-12-03T20:00:00Z",
    "home": "Tottenham",
    "away": "Fulham",
+   "logo_home": "https://crests.football-data.org/73.png",
+   "logo_away": "https://crests.football-data.org/63.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1444,6 +1504,8 @@
    "kickoff_utc": "2026-12-05T12:30:00Z",
    "home": "Chelsea",
    "away": "Liverpool",
+   "logo_home": "https://crests.football-data.org/61.png",
+   "logo_away": "https://crests.football-data.org/64.png",
    "home_goals": 3,
    "away_goals": 0
   },
@@ -1452,6 +1514,8 @@
    "kickoff_utc": "2026-12-05T15:00:00Z",
    "home": "Leeds United",
    "away": "Ipswich Town",
+   "logo_home": "https://crests.football-data.org/341.png",
+   "logo_away": "https://crests.football-data.org/349.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1460,6 +1524,8 @@
    "kickoff_utc": "2026-12-05T15:00:00Z",
    "home": "Bournemouth",
    "away": "Hull City",
+   "logo_home": "https://crests.football-data.org/bournemouth.png",
+   "logo_away": "https://crests.football-data.org/322.png",
    "home_goals": 0,
    "away_goals": 2
   },
@@ -1468,6 +1534,8 @@
    "kickoff_utc": "2026-12-05T15:00:00Z",
    "home": "Aston Villa",
    "away": "Crystal Palace",
+   "logo_home": "https://crests.football-data.org/58.png",
+   "logo_away": "https://crests.football-data.org/354.png",
    "home_goals": 3,
    "away_goals": 3
   },
@@ -1476,6 +1544,8 @@
    "kickoff_utc": "2026-12-05T16:35:00Z",
    "home": "Man United",
    "away": "Coventry City",
+   "logo_home": "https://crests.football-data.org/66.png",
+   "logo_away": "https://crests.football-data.org/1076.png",
    "home_goals": 3,
    "away_goals": 1
   },
@@ -1484,6 +1554,8 @@
    "kickoff_utc": "2026-12-05T17:30:00Z",
    "home": "Nottingham",
    "away": "Brighton Hove",
+   "logo_home": "https://crests.football-data.org/351.png",
+   "logo_away": "https://crests.football-data.org/397.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1492,6 +1564,8 @@
    "kickoff_utc": "2026-12-05T20:00:00Z",
    "home": "Brentford",
    "away": "Man City",
+   "logo_home": "https://crests.football-data.org/402.png",
+   "logo_away": "https://crests.football-data.org/65.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1500,6 +1574,8 @@
    "kickoff_utc": "2026-12-06T14:00:00Z",
    "home": "Newcastle",
    "away": "Sunderland",
+   "logo_home": "https://crests.football-data.org/67.png",
+   "logo_away": "https://crests.football-data.org/71.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1508,6 +1584,8 @@
    "kickoff_utc": "2026-12-06T14:00:00Z",
    "home": "Everton",
    "away": "Fulham",
+   "logo_home": "https://crests.football-data.org/62.png",
+   "logo_away": "https://crests.football-data.org/63.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1516,6 +1594,8 @@
    "kickoff_utc": "2026-12-06T16:30:00Z",
    "home": "Tottenham",
    "away": "Arsenal",
+   "logo_home": "https://crests.football-data.org/73.png",
+   "logo_away": "https://crests.football-data.org/57.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1524,6 +1604,8 @@
    "kickoff_utc": "2026-11-21T13:00:00Z",
    "home": "Alavés",
    "away": "Deportivo",
+   "logo_home": "https://crests.football-data.org/263.png",
+   "logo_away": "https://crests.football-data.org/560.png",
    "home_goals": 3,
    "away_goals": 1
   },
@@ -1532,6 +1614,8 @@
    "kickoff_utc": "2026-11-21T15:15:00Z",
    "home": "Rayo Vallecano",
    "away": "Valencia",
+   "logo_home": "https://crests.football-data.org/87.png",
+   "logo_away": "https://crests.football-data.org/95.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1540,6 +1624,8 @@
    "kickoff_utc": "2026-11-21T17:30:00Z",
    "home": "Sevilla FC",
    "away": "Real Betis",
+   "logo_home": "https://crests.football-data.org/559.png",
+   "logo_away": "https://crests.football-data.org/90.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1548,6 +1634,8 @@
    "kickoff_utc": "2026-11-21T20:00:00Z",
    "home": "Real Madrid",
    "away": "Celta",
+   "logo_home": "https://crests.football-data.org/86.png",
+   "logo_away": "https://crests.football-data.org/558.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1556,6 +1644,8 @@
    "kickoff_utc": "2026-11-22T13:00:00Z",
    "home": "Barça",
    "away": "Villarreal",
+   "logo_home": "https://crests.football-data.org/81.png",
+   "logo_away": "https://crests.football-data.org/94.png",
    "home_goals": 3,
    "away_goals": 2
   },
@@ -1564,6 +1654,8 @@
    "kickoff_utc": "2026-11-22T15:15:00Z",
    "home": "Santander",
    "away": "Real Sociedad",
+   "logo_home": "https://crests.football-data.org/5335.png",
+   "logo_away": "https://crests.football-data.org/92.png",
    "home_goals": 3,
    "away_goals": 2
   },
@@ -1572,6 +1664,8 @@
    "kickoff_utc": "2026-11-22T17:30:00Z",
    "home": "Osasuna",
    "away": "Málaga",
+   "logo_home": "https://crests.football-data.org/79.png",
+   "logo_away": "https://crests.football-data.org/84.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -1580,6 +1674,8 @@
    "kickoff_utc": "2026-11-22T20:00:00Z",
    "home": "Getafe",
    "away": "Atleti",
+   "logo_home": "https://crests.football-data.org/82.png",
+   "logo_away": "https://crests.football-data.org/78.png",
    "home_goals": 0,
    "away_goals": 3
   },
@@ -1588,6 +1684,8 @@
    "kickoff_utc": "2026-11-23T20:00:00Z",
    "home": "Levante",
    "away": "Elche",
+   "logo_home": "https://crests.football-data.org/88.png",
+   "logo_away": "https://crests.football-data.org/285.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1596,6 +1694,8 @@
    "kickoff_utc": "2026-11-27T20:00:00Z",
    "home": "Levante",
    "away": "Santander",
+   "logo_home": "https://crests.football-data.org/88.png",
+   "logo_away": "https://crests.football-data.org/5335.png",
    "home_goals": 1,
    "away_goals": 3
   },
@@ -1604,6 +1704,8 @@
    "kickoff_utc": "2026-11-28T13:00:00Z",
    "home": "Real Betis",
    "away": "Rayo Vallecano",
+   "logo_home": "https://crests.football-data.org/90.png",
+   "logo_away": "https://crests.football-data.org/87.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1612,6 +1714,8 @@
    "kickoff_utc": "2026-11-28T15:15:00Z",
    "home": "Málaga",
    "away": "Athletic",
+   "logo_home": "https://crests.football-data.org/84.png",
+   "logo_away": "https://crests.football-data.org/77.png",
    "home_goals": 3,
    "away_goals": 4
   },
@@ -1620,6 +1724,8 @@
    "kickoff_utc": "2026-11-28T17:30:00Z",
    "home": "Elche",
    "away": "Atleti",
+   "logo_home": "https://crests.football-data.org/285.png",
+   "logo_away": "https://crests.football-data.org/78.png",
    "home_goals": 2,
    "away_goals": 3
   },
@@ -1628,6 +1734,8 @@
    "kickoff_utc": "2026-11-28T20:00:00Z",
    "home": "Real Madrid",
    "away": "Alavés",
+   "logo_home": "https://crests.football-data.org/86.png",
+   "logo_away": "https://crests.football-data.org/263.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -1636,6 +1744,8 @@
    "kickoff_utc": "2026-11-29T13:00:00Z",
    "home": "Valencia",
    "away": "Osasuna",
+   "logo_home": "https://crests.football-data.org/95.png",
+   "logo_away": "https://crests.football-data.org/79.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1644,6 +1754,8 @@
    "kickoff_utc": "2026-11-29T15:15:00Z",
    "home": "Deportivo",
    "away": "Barça",
+   "logo_home": "https://crests.football-data.org/560.png",
+   "logo_away": "https://crests.football-data.org/81.png",
    "home_goals": 1,
    "away_goals": 5
   },
@@ -1652,6 +1764,8 @@
    "kickoff_utc": "2026-11-29T17:30:00Z",
    "home": "Celta",
    "away": "Villarreal",
+   "logo_home": "https://crests.football-data.org/558.png",
+   "logo_away": "https://crests.football-data.org/94.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -1660,6 +1774,8 @@
    "kickoff_utc": "2026-11-29T20:00:00Z",
    "home": "Real Sociedad",
    "away": "Sevilla FC",
+   "logo_home": "https://crests.football-data.org/92.png",
+   "logo_away": "https://crests.football-data.org/559.png",
    "home_goals": 2,
    "away_goals": 4
   },
@@ -1668,6 +1784,8 @@
    "kickoff_utc": "2026-11-30T20:00:00Z",
    "home": "Espanyol",
    "away": "Getafe",
+   "logo_home": "https://crests.football-data.org/80.png",
+   "logo_away": "https://crests.football-data.org/82.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1676,6 +1794,8 @@
    "kickoff_utc": "2026-12-02T18:00:00Z",
    "home": "Real Sociedad",
    "away": "Real Madrid",
+   "logo_home": "https://crests.football-data.org/92.png",
+   "logo_away": "https://crests.football-data.org/86.png",
    "home_goals": 0,
    "away_goals": 4
   },
@@ -1684,6 +1804,8 @@
    "kickoff_utc": "2026-12-02T20:30:00Z",
    "home": "Barça",
    "away": "Atleti",
+   "logo_home": "https://crests.football-data.org/81.png",
+   "logo_away": "https://crests.football-data.org/78.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1692,6 +1814,8 @@
    "kickoff_utc": "2026-12-04T20:00:00Z",
    "home": "Alavés",
    "away": "Espanyol",
+   "logo_home": "https://crests.football-data.org/263.png",
+   "logo_away": "https://crests.football-data.org/80.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1700,6 +1824,8 @@
    "kickoff_utc": "2026-12-05T13:00:00Z",
    "home": "Santander",
    "away": "Deportivo",
+   "logo_home": "https://crests.football-data.org/5335.png",
+   "logo_away": "https://crests.football-data.org/560.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -1708,6 +1834,8 @@
    "kickoff_utc": "2026-12-05T15:15:00Z",
    "home": "Rayo Vallecano",
    "away": "Levante",
+   "logo_home": "https://crests.football-data.org/87.png",
+   "logo_away": "https://crests.football-data.org/88.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1716,6 +1844,8 @@
    "kickoff_utc": "2026-12-05T17:30:00Z",
    "home": "Villarreal",
    "away": "Real Sociedad",
+   "logo_home": "https://crests.football-data.org/94.png",
+   "logo_away": "https://crests.football-data.org/92.png",
    "home_goals": 3,
    "away_goals": 1
   },
@@ -1724,6 +1854,8 @@
    "kickoff_utc": "2026-12-05T20:00:00Z",
    "home": "Barça",
    "away": "Celta",
+   "logo_home": "https://crests.football-data.org/81.png",
+   "logo_away": "https://crests.football-data.org/558.png",
    "home_goals": 4,
    "away_goals": 1
   },
@@ -1732,6 +1864,8 @@
    "kickoff_utc": "2026-12-06T13:00:00Z",
    "home": "Osasuna",
    "away": "Elche",
+   "logo_home": "https://crests.football-data.org/79.png",
+   "logo_away": "https://crests.football-data.org/285.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1740,6 +1874,8 @@
    "kickoff_utc": "2026-12-06T15:15:00Z",
    "home": "Athletic",
    "away": "Real Madrid",
+   "logo_home": "https://crests.football-data.org/77.png",
+   "logo_away": "https://crests.football-data.org/86.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1748,6 +1884,8 @@
    "kickoff_utc": "2026-12-06T17:30:00Z",
    "home": "Getafe",
    "away": "Valencia",
+   "logo_home": "https://crests.football-data.org/82.png",
+   "logo_away": "https://crests.football-data.org/95.png",
    "home_goals": 0,
    "away_goals": 3
   },
@@ -1756,6 +1894,8 @@
    "kickoff_utc": "2026-12-06T20:00:00Z",
    "home": "Atleti",
    "away": "Real Betis",
+   "logo_home": "https://crests.football-data.org/78.png",
+   "logo_away": "https://crests.football-data.org/90.png",
    "home_goals": 5,
    "away_goals": 6
   },
@@ -1764,6 +1904,8 @@
    "kickoff_utc": "2026-12-07T20:00:00Z",
    "home": "Sevilla FC",
    "away": "Málaga",
+   "logo_home": "https://crests.football-data.org/559.png",
+   "logo_away": "https://crests.football-data.org/84.png",
    "home_goals": 6,
    "away_goals": 1
   },
@@ -1772,6 +1914,8 @@
    "kickoff_utc": "2026-12-09T19:00:00Z",
    "home": "Rayo Vallecano",
    "away": "Athletic",
+   "logo_home": "https://crests.football-data.org/87.png",
+   "logo_away": "https://crests.football-data.org/77.png",
    "home_goals": 0,
    "away_goals": 5
   },
@@ -1780,6 +1924,8 @@
    "kickoff_utc": "2026-12-11T20:00:00Z",
    "home": "Elche",
    "away": "Sevilla FC",
+   "logo_home": "https://crests.football-data.org/285.png",
+   "logo_away": "https://crests.football-data.org/559.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1788,6 +1934,8 @@
    "kickoff_utc": "2026-11-21T14:30:00Z",
    "home": "Leverkusen",
    "away": "SC Paderborn",
+   "logo_home": "https://crests.football-data.org/3.png",
+   "logo_away": "https://crests.football-data.org/29.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -1796,6 +1944,8 @@
    "kickoff_utc": "2026-11-21T14:30:00Z",
    "home": "Union Berlin",
    "away": "RB Leipzig",
+   "logo_home": "https://crests.football-data.org/28.png",
+   "logo_away": "https://crests.football-data.org/721.png",
    "home_goals": 1,
    "away_goals": 5
   },
@@ -1804,6 +1954,8 @@
    "kickoff_utc": "2026-11-21T14:30:00Z",
    "home": "Elversberg",
    "away": "Freiburg",
+   "logo_home": "https://crests.football-data.org/719.png",
+   "logo_away": "https://crests.football-data.org/17.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1812,6 +1964,8 @@
    "kickoff_utc": "2026-11-21T14:30:00Z",
    "home": "M'gladbach",
    "away": "Dortmund",
+   "logo_home": "https://crests.football-data.org/18.png",
+   "logo_away": "https://crests.football-data.org/4.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1820,6 +1974,8 @@
    "kickoff_utc": "2026-11-21T14:30:00Z",
    "home": "Frankfurt",
    "away": "Hoffenheim",
+   "logo_home": "https://crests.football-data.org/19.png",
+   "logo_away": "https://crests.football-data.org/2.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -1828,6 +1984,8 @@
    "kickoff_utc": "2026-11-21T17:30:00Z",
    "home": "Schalke",
    "away": "Stuttgart",
+   "logo_home": "https://crests.football-data.org/6.png",
+   "logo_away": "https://crests.football-data.org/10.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1836,6 +1994,8 @@
    "kickoff_utc": "2026-11-22T14:30:00Z",
    "home": "Augsburg",
    "away": "Mainz",
+   "logo_home": "https://crests.football-data.org/16.png",
+   "logo_away": "https://crests.football-data.org/15.png",
    "home_goals": 3,
    "away_goals": 1
   },
@@ -1844,6 +2004,8 @@
    "kickoff_utc": "2026-11-22T16:30:00Z",
    "home": "Bremen",
    "away": "HSV",
+   "logo_home": "https://crests.football-data.org/12.png",
+   "logo_away": "https://crests.football-data.org/7.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -1852,6 +2014,8 @@
    "kickoff_utc": "2026-11-27T19:30:00Z",
    "home": "Bremen",
    "away": "M'gladbach",
+   "logo_home": "https://crests.football-data.org/12.png",
+   "logo_away": "https://crests.football-data.org/18.png",
    "home_goals": 3,
    "away_goals": 3
   },
@@ -1860,6 +2024,8 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "1. FC Köln",
    "away": "Elversberg",
+   "logo_home": "https://crests.football-data.org/1.png",
+   "logo_away": "https://crests.football-data.org/719.png",
    "home_goals": 5,
    "away_goals": 0
   },
@@ -1868,6 +2034,8 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "Mainz",
    "away": "Union Berlin",
+   "logo_home": "https://crests.football-data.org/15.png",
+   "logo_away": "https://crests.football-data.org/28.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1876,6 +2044,8 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "SC Paderborn",
    "away": "Schalke",
+   "logo_home": "https://crests.football-data.org/29.png",
+   "logo_away": "https://crests.football-data.org/6.png",
    "home_goals": 8,
    "away_goals": 1
   },
@@ -1884,6 +2054,8 @@
    "kickoff_utc": "2026-11-28T14:30:00Z",
    "home": "HSV",
    "away": "Bayern",
+   "logo_home": "https://crests.football-data.org/7.png",
+   "logo_away": "https://crests.football-data.org/5.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -1892,6 +2064,8 @@
    "kickoff_utc": "2026-11-28T17:30:00Z",
    "home": "Stuttgart",
    "away": "Frankfurt",
+   "logo_home": "https://crests.football-data.org/10.png",
+   "logo_away": "https://crests.football-data.org/19.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1900,6 +2074,8 @@
    "kickoff_utc": "2026-11-29T14:30:00Z",
    "home": "Freiburg",
    "away": "RB Leipzig",
+   "logo_home": "https://crests.football-data.org/17.png",
+   "logo_away": "https://crests.football-data.org/721.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -1908,6 +2084,8 @@
    "kickoff_utc": "2026-11-29T16:30:00Z",
    "home": "Hoffenheim",
    "away": "Augsburg",
+   "logo_home": "https://crests.football-data.org/2.png",
+   "logo_away": "https://crests.football-data.org/16.png",
    "home_goals": 0,
    "away_goals": 4
   },
@@ -1916,6 +2094,8 @@
    "kickoff_utc": "2026-11-29T18:30:00Z",
    "home": "Dortmund",
    "away": "Leverkusen",
+   "logo_home": "https://crests.football-data.org/4.png",
+   "logo_away": "https://crests.football-data.org/3.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -1924,6 +2104,8 @@
    "kickoff_utc": "2026-12-04T19:30:00Z",
    "home": "Bayern",
    "away": "SC Paderborn",
+   "logo_home": "https://crests.football-data.org/5.png",
+   "logo_away": "https://crests.football-data.org/29.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -1932,6 +2114,8 @@
    "kickoff_utc": "2026-12-05T14:30:00Z",
    "home": "Union Berlin",
    "away": "HSV",
+   "logo_home": "https://crests.football-data.org/28.png",
+   "logo_away": "https://crests.football-data.org/7.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -1940,6 +2124,8 @@
    "kickoff_utc": "2026-12-05T14:30:00Z",
    "home": "Leverkusen",
    "away": "M'gladbach",
+   "logo_home": "https://crests.football-data.org/3.png",
+   "logo_away": "https://crests.football-data.org/18.png",
    "home_goals": 3,
    "away_goals": 1
   },
@@ -1948,6 +2134,8 @@
    "kickoff_utc": "2026-12-05T14:30:00Z",
    "home": "RB Leipzig",
    "away": "Mainz",
+   "logo_home": "https://crests.football-data.org/721.png",
+   "logo_away": "https://crests.football-data.org/15.png",
    "home_goals": 1,
    "away_goals": 3
   },
@@ -1956,6 +2144,8 @@
    "kickoff_utc": "2026-12-05T14:30:00Z",
    "home": "Freiburg",
    "away": "Hoffenheim",
+   "logo_home": "https://crests.football-data.org/17.png",
+   "logo_away": "https://crests.football-data.org/2.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -1964,6 +2154,8 @@
    "kickoff_utc": "2026-12-05T14:30:00Z",
    "home": "Augsburg",
    "away": "1. FC Köln",
+   "logo_home": "https://crests.football-data.org/16.png",
+   "logo_away": "https://crests.football-data.org/1.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -1972,6 +2164,8 @@
    "kickoff_utc": "2026-12-05T17:30:00Z",
    "home": "Frankfurt",
    "away": "Bremen",
+   "logo_home": "https://crests.football-data.org/19.png",
+   "logo_away": "https://crests.football-data.org/12.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -1980,6 +2174,8 @@
    "kickoff_utc": "2026-12-06T14:30:00Z",
    "home": "Schalke",
    "away": "Dortmund",
+   "logo_home": "https://crests.football-data.org/6.png",
+   "logo_away": "https://crests.football-data.org/4.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -1988,6 +2184,8 @@
    "kickoff_utc": "2026-12-06T16:30:00Z",
    "home": "Elversberg",
    "away": "Stuttgart",
+   "logo_home": "https://crests.football-data.org/719.png",
+   "logo_away": "https://crests.football-data.org/10.png",
    "home_goals": 5,
    "away_goals": 2
   },
@@ -1996,6 +2194,8 @@
    "kickoff_utc": "2026-12-11T19:30:00Z",
    "home": "HSV",
    "away": "Schalke",
+   "logo_home": "https://crests.football-data.org/7.png",
+   "logo_away": "https://crests.football-data.org/6.png",
    "home_goals": 1,
    "away_goals": 3
   },
@@ -2004,6 +2204,8 @@
    "kickoff_utc": "2026-11-21T14:00:00Z",
    "home": "Como 1907",
    "away": "Cagliari",
+   "logo_home": "https://crests.football-data.org/7397.png",
+   "logo_away": "https://crests.football-data.org/104.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -2012,6 +2214,8 @@
    "kickoff_utc": "2026-11-21T14:00:00Z",
    "home": "Lazio",
    "away": "Lecce",
+   "logo_home": "https://crests.football-data.org/110.png",
+   "logo_away": "https://crests.football-data.org/5890.png",
    "home_goals": 3,
    "away_goals": 0
   },
@@ -2020,6 +2224,8 @@
    "kickoff_utc": "2026-11-21T17:00:00Z",
    "home": "Parma",
    "away": "Roma",
+   "logo_home": "https://crests.football-data.org/112.png",
+   "logo_away": "https://crests.football-data.org/100.png",
    "home_goals": 1,
    "away_goals": 5
   },
@@ -2028,6 +2234,8 @@
    "kickoff_utc": "2026-11-21T19:45:00Z",
    "home": "Napoli",
    "away": "Torino",
+   "logo_home": "https://crests.football-data.org/113.png",
+   "logo_away": "https://crests.football-data.org/586.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -2036,6 +2244,8 @@
    "kickoff_utc": "2026-11-22T11:30:00Z",
    "home": "Juventus",
    "away": "Venezia FC",
+   "logo_home": "https://crests.football-data.org/109.png",
+   "logo_away": "https://crests.football-data.org/454.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -2044,6 +2254,8 @@
    "kickoff_utc": "2026-11-22T14:00:00Z",
    "home": "Bologna",
    "away": "Udinese",
+   "logo_home": "https://crests.football-data.org/103.png",
+   "logo_away": "https://crests.football-data.org/115.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -2052,6 +2264,8 @@
    "kickoff_utc": "2026-11-22T14:00:00Z",
    "home": "Sassuolo",
    "away": "Genoa",
+   "logo_home": "https://crests.football-data.org/471.png",
+   "logo_away": "https://crests.football-data.org/107.png",
    "home_goals": 0,
    "away_goals": 2
   },
@@ -2060,6 +2274,8 @@
    "kickoff_utc": "2026-11-22T17:00:00Z",
    "home": "Milan",
    "away": "Frosinone",
+   "logo_home": "https://crests.football-data.org/98.png",
+   "logo_away": "https://crests.football-data.org/470.png",
    "home_goals": 5,
    "away_goals": 1
   },
@@ -2068,6 +2284,8 @@
    "kickoff_utc": "2026-11-22T19:45:00Z",
    "home": "Atalanta",
    "away": "Inter",
+   "logo_home": "https://crests.football-data.org/102.png",
+   "logo_away": "https://crests.football-data.org/108.png",
    "home_goals": 4,
    "away_goals": 4
   },
@@ -2076,6 +2294,8 @@
    "kickoff_utc": "2026-11-23T19:45:00Z",
    "home": "Monza",
    "away": "Fiorentina",
+   "logo_home": "https://crests.football-data.org/5911.png",
+   "logo_away": "https://crests.football-data.org/99.png",
    "home_goals": 3,
    "away_goals": 0
   },
@@ -2084,6 +2304,8 @@
    "kickoff_utc": "2026-11-27T19:45:00Z",
    "home": "Venezia FC",
    "away": "Bologna",
+   "logo_home": "https://crests.football-data.org/454.png",
+   "logo_away": "https://crests.football-data.org/103.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -2092,6 +2314,8 @@
    "kickoff_utc": "2026-11-28T14:00:00Z",
    "home": "Frosinone",
    "away": "Parma",
+   "logo_home": "https://crests.football-data.org/470.png",
+   "logo_away": "https://crests.football-data.org/112.png",
    "home_goals": 3,
    "away_goals": 0
   },
@@ -2100,6 +2324,8 @@
    "kickoff_utc": "2026-11-28T17:00:00Z",
    "home": "Torino",
    "away": "Lazio",
+   "logo_home": "https://crests.football-data.org/586.png",
+   "logo_away": "https://crests.football-data.org/110.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -2108,6 +2334,8 @@
    "kickoff_utc": "2026-11-28T19:45:00Z",
    "home": "Inter",
    "away": "Genoa",
+   "logo_home": "https://crests.football-data.org/108.png",
+   "logo_away": "https://crests.football-data.org/107.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -2116,6 +2344,8 @@
    "kickoff_utc": "2026-11-29T11:30:00Z",
    "home": "Udinese",
    "away": "Fiorentina",
+   "logo_home": "https://crests.football-data.org/115.png",
+   "logo_away": "https://crests.football-data.org/99.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -2124,6 +2354,8 @@
    "kickoff_utc": "2026-11-29T14:00:00Z",
    "home": "Sassuolo",
    "away": "Napoli",
+   "logo_home": "https://crests.football-data.org/471.png",
+   "logo_away": "https://crests.football-data.org/113.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -2132,6 +2364,8 @@
    "kickoff_utc": "2026-11-29T17:00:00Z",
    "home": "Roma",
    "away": "Monza",
+   "logo_home": "https://crests.football-data.org/100.png",
+   "logo_away": "https://crests.football-data.org/5911.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -2140,6 +2374,8 @@
    "kickoff_utc": "2026-11-29T19:45:00Z",
    "home": "Como 1907",
    "away": "Juventus",
+   "logo_home": "https://crests.football-data.org/7397.png",
+   "logo_away": "https://crests.football-data.org/109.png",
    "home_goals": 3,
    "away_goals": 0
   },
@@ -2148,6 +2384,8 @@
    "kickoff_utc": "2026-11-30T17:30:00Z",
    "home": "Lecce",
    "away": "Atalanta",
+   "logo_home": "https://crests.football-data.org/5890.png",
+   "logo_away": "https://crests.football-data.org/102.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -2156,6 +2394,8 @@
    "kickoff_utc": "2026-11-30T19:45:00Z",
    "home": "Cagliari",
    "away": "Milan",
+   "logo_home": "https://crests.football-data.org/104.png",
+   "logo_away": "https://crests.football-data.org/98.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -2164,6 +2404,8 @@
    "kickoff_utc": "2026-12-04T19:45:00Z",
    "home": "Bologna",
    "away": "Roma",
+   "logo_home": "https://crests.football-data.org/103.png",
+   "logo_away": "https://crests.football-data.org/100.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -2172,6 +2414,8 @@
    "kickoff_utc": "2026-12-05T14:00:00Z",
    "home": "Monza",
    "away": "Como 1907",
+   "logo_home": "https://crests.football-data.org/5911.png",
+   "logo_away": "https://crests.football-data.org/7397.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -2180,6 +2424,8 @@
    "kickoff_utc": "2026-12-05T17:00:00Z",
    "home": "Frosinone",
    "away": "Inter",
+   "logo_home": "https://crests.football-data.org/470.png",
+   "logo_away": "https://crests.football-data.org/108.png",
    "home_goals": 4,
    "away_goals": 4
   },
@@ -2188,6 +2434,8 @@
    "kickoff_utc": "2026-12-05T19:45:00Z",
    "home": "Napoli",
    "away": "Lecce",
+   "logo_home": "https://crests.football-data.org/113.png",
+   "logo_away": "https://crests.football-data.org/5890.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -2196,6 +2444,8 @@
    "kickoff_utc": "2026-12-06T11:30:00Z",
    "home": "Genoa",
    "away": "Torino",
+   "logo_home": "https://crests.football-data.org/107.png",
+   "logo_away": "https://crests.football-data.org/586.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -2204,6 +2454,8 @@
    "kickoff_utc": "2026-12-06T14:00:00Z",
    "home": "Lazio",
    "away": "Atalanta",
+   "logo_home": "https://crests.football-data.org/110.png",
+   "logo_away": "https://crests.football-data.org/102.png",
    "home_goals": 2,
    "away_goals": 2
   },
@@ -2212,6 +2464,8 @@
    "kickoff_utc": "2026-12-06T17:00:00Z",
    "home": "Juventus",
    "away": "Udinese",
+   "logo_home": "https://crests.football-data.org/109.png",
+   "logo_away": "https://crests.football-data.org/115.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -2220,6 +2474,8 @@
    "kickoff_utc": "2026-12-06T19:45:00Z",
    "home": "Milan",
    "away": "Parma",
+   "logo_home": "https://crests.football-data.org/98.png",
+   "logo_away": "https://crests.football-data.org/112.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -2228,6 +2484,8 @@
    "kickoff_utc": "2026-12-07T17:30:00Z",
    "home": "Venezia FC",
    "away": "Sassuolo",
+   "logo_home": "https://crests.football-data.org/454.png",
+   "logo_away": "https://crests.football-data.org/471.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -2236,22 +2494,18 @@
    "kickoff_utc": "2026-12-07T19:45:00Z",
    "home": "Fiorentina",
    "away": "Cagliari",
+   "logo_home": "https://crests.football-data.org/99.png",
+   "logo_away": "https://crests.football-data.org/104.png",
    "home_goals": 3,
    "away_goals": 1
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-12-11T19:45:00Z",
-   "home": "Udinese",
-   "away": "Frosinone",
-   "home_goals": 2,
-   "away_goals": 3
   },
   {
    "league": "FL1",
    "kickoff_utc": "2026-11-21T16:15:00Z",
    "home": "Nice",
    "away": "PSG",
+   "logo_home": "https://crests.football-data.org/522.png",
+   "logo_away": "https://crests.football-data.org/524.png",
    "home_goals": 2,
    "away_goals": 3
   },
@@ -2260,6 +2514,8 @@
    "kickoff_utc": "2026-11-21T19:45:00Z",
    "home": "Monaco",
    "away": "Auxerre",
+   "logo_home": "https://crests.football-data.org/548.png",
+   "logo_away": "https://crests.football-data.org/519.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -2268,6 +2524,8 @@
    "kickoff_utc": "2026-11-21T19:45:00Z",
    "home": "RC Lens",
    "away": "Toulouse",
+   "logo_home": "https://crests.football-data.org/546.png",
+   "logo_away": "https://crests.football-data.org/511.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -2276,6 +2534,8 @@
    "kickoff_utc": "2026-11-21T19:45:00Z",
    "home": "Lille",
    "away": "Olympique Lyon",
+   "logo_home": "https://crests.football-data.org/521.png",
+   "logo_away": "https://crests.football-data.org/523.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -2284,6 +2544,8 @@
    "kickoff_utc": "2026-11-21T19:45:00Z",
    "home": "Strasbourg",
    "away": "Brest",
+   "logo_home": "https://crests.football-data.org/576.png",
+   "logo_away": "https://crests.football-data.org/512.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -2292,6 +2554,8 @@
    "kickoff_utc": "2026-11-22T14:00:00Z",
    "home": "Paris FC",
    "away": "Angers SCO",
+   "logo_home": "https://crests.football-data.org/1045.png",
+   "logo_away": "https://crests.football-data.org/532.png",
    "home_goals": 4,
    "away_goals": 0
   },
@@ -2300,6 +2564,8 @@
    "kickoff_utc": "2026-11-22T16:15:00Z",
    "home": "Lorient",
    "away": "Stade Rennais",
+   "logo_home": "https://crests.football-data.org/525.png",
+   "logo_away": "https://crests.football-data.org/529.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -2308,6 +2574,8 @@
    "kickoff_utc": "2026-11-22T19:45:00Z",
    "home": "Marseille",
    "away": "Le Mans",
+   "logo_home": "https://crests.football-data.org/516.png",
+   "logo_away": "https://crests.football-data.org/535.png",
    "home_goals": 2,
    "away_goals": 3
   },
@@ -2316,6 +2584,8 @@
    "kickoff_utc": "2026-11-27T19:45:00Z",
    "home": "Brest",
    "away": "Paris FC",
+   "logo_home": "https://crests.football-data.org/512.png",
+   "logo_away": "https://crests.football-data.org/1045.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -2324,6 +2594,8 @@
    "kickoff_utc": "2026-11-28T16:15:00Z",
    "home": "Angers SCO",
    "away": "RC Lens",
+   "logo_home": "https://crests.football-data.org/532.png",
+   "logo_away": "https://crests.football-data.org/546.png",
    "home_goals": 2,
    "away_goals": 5
   },
@@ -2332,6 +2604,8 @@
    "kickoff_utc": "2026-11-28T19:45:00Z",
    "home": "Le Mans",
    "away": "Lille",
+   "logo_home": "https://crests.football-data.org/535.png",
+   "logo_away": "https://crests.football-data.org/521.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -2340,6 +2614,8 @@
    "kickoff_utc": "2026-11-28T19:45:00Z",
    "home": "Nice",
    "away": "Troyes",
+   "logo_home": "https://crests.football-data.org/522.png",
+   "logo_away": "https://crests.football-data.org/531.png",
    "home_goals": 4,
    "away_goals": 1
   },
@@ -2348,6 +2624,8 @@
    "kickoff_utc": "2026-11-28T19:45:00Z",
    "home": "Le Havre",
    "away": "Strasbourg",
+   "logo_home": "https://crests.football-data.org/533.png",
+   "logo_away": "https://crests.football-data.org/576.png",
    "home_goals": 1,
    "away_goals": 3
   },
@@ -2356,6 +2634,8 @@
    "kickoff_utc": "2026-11-28T19:45:00Z",
    "home": "PSG",
    "away": "Lorient",
+   "logo_home": "https://crests.football-data.org/524.png",
+   "logo_away": "https://crests.football-data.org/525.png",
    "home_goals": 2,
    "away_goals": 0
   },
@@ -2364,6 +2644,8 @@
    "kickoff_utc": "2026-11-29T14:00:00Z",
    "home": "Auxerre",
    "away": "Marseille",
+   "logo_home": "https://crests.football-data.org/519.png",
+   "logo_away": "https://crests.football-data.org/516.png",
    "home_goals": 0,
    "away_goals": 2
   },
@@ -2372,6 +2654,8 @@
    "kickoff_utc": "2026-11-29T16:15:00Z",
    "home": "Toulouse",
    "away": "Stade Rennais",
+   "logo_home": "https://crests.football-data.org/511.png",
+   "logo_away": "https://crests.football-data.org/529.png",
    "home_goals": 3,
    "away_goals": 2
   },
@@ -2380,6 +2664,8 @@
    "kickoff_utc": "2026-11-29T19:45:00Z",
    "home": "Olympique Lyon",
    "away": "Monaco",
+   "logo_home": "https://crests.football-data.org/523.png",
+   "logo_away": "https://crests.football-data.org/548.png",
    "home_goals": 1,
    "away_goals": 3
   },
@@ -2388,6 +2674,8 @@
    "kickoff_utc": "2026-12-04T19:45:00Z",
    "home": "Toulouse",
    "away": "PSG",
+   "logo_home": "https://crests.football-data.org/511.png",
+   "logo_away": "https://crests.football-data.org/524.png",
    "home_goals": 0,
    "away_goals": 2
   },
@@ -2396,6 +2684,8 @@
    "kickoff_utc": "2026-12-05T16:15:00Z",
    "home": "Lille",
    "away": "Auxerre",
+   "logo_home": "https://crests.football-data.org/521.png",
+   "logo_away": "https://crests.football-data.org/519.png",
    "home_goals": 1,
    "away_goals": 1
   },
@@ -2404,6 +2694,8 @@
    "kickoff_utc": "2026-12-05T19:45:00Z",
    "home": "Monaco",
    "away": "Angers SCO",
+   "logo_home": "https://crests.football-data.org/548.png",
+   "logo_away": "https://crests.football-data.org/532.png",
    "home_goals": 2,
    "away_goals": 1
   },
@@ -2412,6 +2704,8 @@
    "kickoff_utc": "2026-12-05T19:45:00Z",
    "home": "RC Lens",
    "away": "Le Havre",
+   "logo_home": "https://crests.football-data.org/546.png",
+   "logo_away": "https://crests.football-data.org/533.png",
    "home_goals": 0,
    "away_goals": 1
   },
@@ -2420,6 +2714,8 @@
    "kickoff_utc": "2026-12-05T19:45:00Z",
    "home": "Strasbourg",
    "away": "Lorient",
+   "logo_home": "https://crests.football-data.org/576.png",
+   "logo_away": "https://crests.football-data.org/525.png",
    "home_goals": 0,
    "away_goals": 2
   },
@@ -2428,6 +2724,8 @@
    "kickoff_utc": "2026-12-05T19:45:00Z",
    "home": "Paris FC",
    "away": "Le Mans",
+   "logo_home": "https://crests.football-data.org/1045.png",
+   "logo_away": "https://crests.football-data.org/535.png",
    "home_goals": 0,
    "away_goals": 0
   },
@@ -2436,6 +2734,8 @@
    "kickoff_utc": "2026-12-06T14:00:00Z",
    "home": "Troyes",
    "away": "Olympique Lyon",
+   "logo_home": "https://crests.football-data.org/531.png",
+   "logo_away": "https://crests.football-data.org/523.png",
    "home_goals": 1,
    "away_goals": 2
   },
@@ -2444,6 +2744,8 @@
    "kickoff_utc": "2026-12-06T16:15:00Z",
    "home": "Stade Rennais",
    "away": "Brest",
+   "logo_home": "https://crests.football-data.org/529.png",
+   "logo_away": "https://crests.football-data.org/512.png",
    "home_goals": 4,
    "away_goals": 3
   },
@@ -2452,6 +2754,8 @@
    "kickoff_utc": "2026-12-06T19:45:00Z",
    "home": "Marseille",
    "away": "Nice",
+   "logo_home": "https://crests.football-data.org/516.png",
+   "logo_away": "https://crests.football-data.org/522.png",
    "home_goals": 1,
    "away_goals": 0
   },
@@ -2460,6 +2764,8 @@
    "kickoff_utc": "2026-12-11T19:45:00Z",
    "home": "Auxerre",
    "away": "Toulouse",
+   "logo_home": "https://crests.football-data.org/519.png",
+   "logo_away": "https://crests.football-data.org/511.png",
    "home_goals": 1,
    "away_goals": 1
   }

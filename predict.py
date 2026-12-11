@@ -70,6 +70,7 @@ def flatten(data):
                 date=datetime.fromisoformat(m["utcDate"].replace("Z", "+00:00")).replace(tzinfo=None),
                 status=m["status"], md=m["matchday"],
                 home=m["homeTeam"]["shortName"], away=m["awayTeam"]["shortName"],
+                home_crest=m["homeTeam"].get("crest"), away_crest=m["awayTeam"].get("crest"),
                 hg=m["score"]["fullTime"]["home"], ag=m["score"]["fullTime"]["away"]))
     return rows
 
@@ -238,6 +239,7 @@ def main():
             matches.append({
                 "kickoff_utc": r["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "home": r["home"], "away": r["away"],
+                "logo_home": r["home_crest"], "logo_away": r["away_crest"],
                 "prob_home": r3(p["home"]), "prob_draw": r3(p["draw"]), "prob_away": r3(p["away"]),
                 "xg_home": round(p["xg_home"], 2), "xg_away": round(p["xg_away"], 2),
                 "likely_score": p["likely_score"],

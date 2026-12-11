@@ -227,6 +227,7 @@ def main():
                 out["results"].append({
                     "league": code, "kickoff_utc": r["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
                     "home": r["home"], "away": r["away"],
+                    "logo_home": r["home_crest"], "logo_away": r["away_crest"],
                     "home_goals": r["hg"], "away_goals": r["ag"]})
         if len(done) < 100:
             print(f"{code}: not enough history ({len(done)}), skipped", file=sys.stderr)

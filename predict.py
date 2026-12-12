@@ -198,12 +198,32 @@ def r3(x):
     return round(x, 3)
 
 
+def update_archive(path, results):
+    """Keeps every finished result we have ever seen, so the leaderboard can still score
+    a pick after predictions.json has dropped the match (it only keeps the last weeks)."""
+    old = []
+    if os.path.exists(path):
+        try:
+            old = json.load(open(path, encoding="utf-8"))
+        except ValueError:
+            old = []
+    keep = ("league", "kickoff_utc", "home", "away", "home_goals", "away_goals")
+    merged = {}
+    for r in old + results:
+        merged[(r["league"], r["kickoff_utc"], r["home"], r["away"])] = {k: r[k] for k in keep}
+    rows = sorted(merged.values(), key=lambda r: r["kickoff_utc"])
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=1)
+    return len(rows)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--local")
     ap.add_argument("--now")
     ap.add_argument("--config", default=os.path.join(HERE, "config.json"))
     ap.add_argument("--out", default=os.path.join(HERE, "predictions.json"))
+    ap.add_argument("--archive", default=os.path.join(HERE, "results_archive.json"))
     args = ap.parse_args()
 
     cfg = json.load(open(args.config, encoding="utf-8"))
@@ -255,6 +275,9 @@ def main():
                 "table_home": table_entry(table, r["home"]), "table_away": table_entry(table, r["away"]),
             })
         out["leagues"].append({"code": code, "name": c["name"], "matches": matches})
+
+    total = update_archive(args.archive, out["results"])
+    print("archive has", total, "results")
 
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

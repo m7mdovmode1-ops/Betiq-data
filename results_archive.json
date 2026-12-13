@@ -1232,6 +1232,14 @@
   "away_goals": 5
  },
  {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-11T19:30:00Z",
+  "home": "HSV",
+  "away": "Schalke",
+  "home_goals": 1,
+  "away_goals": 3
+ },
+ {
   "league": "FL1",
   "kickoff_utc": "2026-12-11T19:45:00Z",
   "home": "Auxerre",
@@ -1240,12 +1248,28 @@
   "away_goals": 1
  },
  {
+  "league": "SA",
+  "kickoff_utc": "2026-12-11T19:45:00Z",
+  "home": "Udinese",
+  "away": "Frosinone",
+  "home_goals": 2,
+  "away_goals": 3
+ },
+ {
   "league": "PD",
   "kickoff_utc": "2026-12-11T20:00:00Z",
   "home": "Elche",
   "away": "Sevilla FC",
   "home_goals": 0,
   "away_goals": 0
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-12T13:00:00Z",
+  "home": "Levante",
+  "away": "Alavés",
+  "home_goals": 3,
+  "away_goals": 3
  },
  {
   "league": "SA",
@@ -1312,6 +1336,14 @@
   "away_goals": 2
  },
  {
+  "league": "PD",
+  "kickoff_utc": "2026-12-12T15:15:00Z",
+  "home": "Villarreal",
+  "away": "Rayo Vallecano",
+  "home_goals": 2,
+  "away_goals": 0
+ },
+ {
   "league": "FL1",
   "kickoff_utc": "2026-12-12T16:15:00Z",
   "home": "PSG",
@@ -1342,6 +1374,14 @@
   "away": "Frankfurt",
   "home_goals": 2,
   "away_goals": 2
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-12T17:30:00Z",
+  "home": "Málaga",
+  "away": "Barça",
+  "home_goals": 0,
+  "away_goals": 6
  },
  {
   "league": "SA",
@@ -1382,5 +1422,13 @@
   "away": "Le Mans",
   "home_goals": 2,
   "away_goals": 0
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-12T20:00:00Z",
+  "home": "Real Betis",
+  "away": "Santander",
+  "home_goals": 1,
+  "away_goals": 1
  }
 ]

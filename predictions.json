@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T01:09:02Z",
+ "updated_at": "2026-12-15T15:57:43Z",
  "leagues": [
   {
    "code": "PL",
@@ -223,7 +223,7 @@
      "away": "Tottenham",
      "logo_home": "https://crests.football-data.org/64.png",
      "logo_away": "https://crests.football-data.org/73.png",
-     "prob_home": 0.53,
+     "prob_home": 0.531,
      "prob_draw": 0.252,
      "prob_away": 0.217,
      "xg_home": 1.58,
@@ -239,7 +239,7 @@
      "prob_first_away": 0.336,
      "prob_no_goal": 0.083,
      "prob_1x": 0.783,
-     "prob_x2": 0.47,
+     "prob_x2": 0.469,
      "prob_12": 0.748,
      "top_scores": [
       {
@@ -277,7 +277,7 @@
      "logo_home": "https://crests.football-data.org/341.png",
      "logo_away": "https://crests.football-data.org/63.png",
      "prob_home": 0.49,
-     "prob_draw": 0.284,
+     "prob_draw": 0.283,
      "prob_away": 0.226,
      "xg_home": 1.33,
      "xg_away": 0.8,
@@ -293,7 +293,7 @@
      "prob_no_goal": 0.119,
      "prob_1x": 0.774,
      "prob_x2": 0.51,
-     "prob_12": 0.716,
+     "prob_12": 0.717,
      "top_scores": [
       {
        "score": "1-0",
@@ -335,10 +335,10 @@
      "away": "Real Madrid",
      "logo_home": "https://crests.football-data.org/560.png",
      "logo_away": "https://crests.football-data.org/86.png",
-     "prob_home": 0.151,
+     "prob_home": 0.152,
      "prob_draw": 0.206,
-     "prob_away": 0.643,
-     "xg_home": 0.85,
+     "prob_away": 0.642,
+     "xg_home": 0.86,
      "xg_away": 2.01,
      "likely_score": "0-2",
      "prob_over25": 0.551,
@@ -350,8 +350,8 @@
      "prob_first_home": 0.282,
      "prob_first_away": 0.661,
      "prob_no_goal": 0.057,
-     "prob_1x": 0.357,
-     "prob_x2": 0.849,
+     "prob_1x": 0.358,
+     "prob_x2": 0.848,
      "prob_12": 0.794,
      "top_scores": [
       {
@@ -388,23 +388,23 @@
      "away": "Atleti",
      "logo_home": "https://crests.football-data.org/558.png",
      "logo_away": "https://crests.football-data.org/78.png",
-     "prob_home": 0.301,
+     "prob_home": 0.3,
      "prob_draw": 0.26,
-     "prob_away": 0.439,
+     "prob_away": 0.44,
      "xg_home": 1.16,
-     "xg_away": 1.45,
+     "xg_away": 1.46,
      "likely_score": "1-1",
      "prob_over25": 0.527,
      "prob_btts": 0.561,
      "prob_over15": 0.773,
      "prob_over35": 0.301,
-     "prob_cs_home": 0.233,
+     "prob_cs_home": 0.232,
      "prob_cs_away": 0.285,
-     "prob_first_home": 0.411,
+     "prob_first_home": 0.41,
      "prob_first_away": 0.516,
      "prob_no_goal": 0.073,
-     "prob_1x": 0.561,
-     "prob_x2": 0.699,
+     "prob_1x": 0.56,
+     "prob_x2": 0.7,
      "prob_12": 0.74,
      "top_scores": [
       {
@@ -420,12 +420,12 @@
        "prob": 0.09
       }
      ],
-     "form_home": "DLLLD",
+     "form_home": "LLLDL",
      "form_away": "DLLWW",
      "table_home": {
       "pos": 16,
-      "pts": 14,
-      "played": 16,
+      "pts": 13,
+      "played": 15,
       "gd": -5
      },
      "table_away": {
@@ -454,7 +454,7 @@
      "prob_cs_home": 0.248,
      "prob_cs_away": 0.203,
      "prob_first_home": 0.496,
-     "prob_first_away": 0.448,
+     "prob_first_away": 0.447,
      "prob_no_goal": 0.056,
      "prob_1x": 0.657,
      "prob_x2": 0.591,
@@ -559,7 +559,7 @@
      "prob_over35": 0.326,
      "prob_cs_home": 0.193,
      "prob_cs_away": 0.306,
-     "prob_first_home": 0.364,
+     "prob_first_home": 0.365,
      "prob_first_away": 0.574,
      "prob_no_goal": 0.061,
      "prob_1x": 0.48,
@@ -668,7 +668,7 @@
      "prob_over25": 0.589,
      "prob_btts": 0.617,
      "prob_over15": 0.814,
-     "prob_over35": 0.391,
+     "prob_over35": 0.39,
      "prob_cs_home": 0.246,
      "prob_cs_away": 0.138,
      "prob_first_home": 0.561,
@@ -833,10 +833,10 @@
      "prob_over25": 0.492,
      "prob_btts": 0.53,
      "prob_over15": 0.749,
-     "prob_over35": 0.255,
+     "prob_over35": 0.256,
      "prob_cs_home": 0.289,
      "prob_cs_away": 0.296,
-     "prob_first_home": 0.44,
+     "prob_first_home": 0.441,
      "prob_first_away": 0.457,
      "prob_no_goal": 0.102,
      "prob_1x": 0.632,
@@ -1758,16 +1758,6 @@
    "logo_away": "https://crests.football-data.org/79.png",
    "home_goals": 5,
    "away_goals": 0
-  },
-  {
-   "league": "PD",
-   "kickoff_utc": "2026-12-14T20:00:00Z",
-   "home": "Espanyol",
-   "away": "Celta",
-   "logo_home": "https://crests.football-data.org/80.png",
-   "logo_away": "https://crests.football-data.org/558.png",
-   "home_goals": 1,
-   "away_goals": 1
   },
   {
    "league": "BL1",

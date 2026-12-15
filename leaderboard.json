@@ -1,13 +1,21 @@
 {
- "updated_at": "2026-12-14T09:55:52Z",
+ "updated_at": "2026-12-15T01:10:22Z",
  "week_start": "2026-12-14",
- "weekly": [],
+ "weekly": [
+  {
+   "id": "bdec6cf56d56",
+   "name": "m7mdov",
+   "points": 2,
+   "played": 2,
+   "correct": 0
+  }
+ ],
  "alltime": [
   {
    "id": "bdec6cf56d56",
    "name": "m7mdov",
-   "points": 14,
-   "played": 3,
+   "points": 16,
+   "played": 5,
    "correct": 3
   }
  ]

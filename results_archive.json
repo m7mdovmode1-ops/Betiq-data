@@ -1582,5 +1582,37 @@
   "away": "Osasuna",
   "home_goals": 5,
   "away_goals": 0
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-14T17:30:00Z",
+  "home": "Atalanta",
+  "away": "Genoa",
+  "home_goals": 3,
+  "away_goals": 0
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-14T19:45:00Z",
+  "home": "Juventus",
+  "away": "Monza",
+  "home_goals": 1,
+  "away_goals": 2
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-14T20:00:00Z",
+  "home": "Hull City",
+  "away": "Tottenham",
+  "home_goals": 2,
+  "away_goals": 0
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-14T20:00:00Z",
+  "home": "Espanyol",
+  "away": "Celta",
+  "home_goals": 1,
+  "away_goals": 1
  }
 ]

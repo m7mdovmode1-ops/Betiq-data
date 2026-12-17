@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T02:06:58Z",
+ "updated_at": "2026-12-17T12:42:53Z",
  "leagues": [
   {
    "code": "PL",
@@ -67,7 +67,7 @@
      "prob_home": 0.712,
      "prob_draw": 0.173,
      "prob_away": 0.115,
-     "xg_home": 2.32,
+     "xg_home": 2.33,
      "xg_away": 0.82,
      "likely_score": "2-0",
      "prob_over25": 0.576,
@@ -146,7 +146,7 @@
       },
       {
        "score": "2-2",
-       "prob": 0.071
+       "prob": 0.072
       }
      ],
      "form_home": "DWWLL",
@@ -233,7 +233,7 @@
      "prob_btts": 0.537,
      "prob_over15": 0.765,
      "prob_over35": 0.285,
-     "prob_cs_home": 0.349,
+     "prob_cs_home": 0.35,
      "prob_cs_away": 0.19,
      "prob_first_home": 0.582,
      "prob_first_away": 0.336,

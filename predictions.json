@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:04:22Z",
+ "updated_at": "2026-12-19T11:44:23Z",
  "leagues": [
   {
    "code": "PL",
@@ -125,7 +125,7 @@
      "likely_score": "2-1",
      "prob_over25": 0.623,
      "prob_btts": 0.654,
-     "prob_over15": 0.835,
+     "prob_over15": 0.836,
      "prob_over35": 0.442,
      "prob_cs_home": 0.194,
      "prob_cs_away": 0.126,

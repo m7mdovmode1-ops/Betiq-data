@@ -1614,5 +1614,29 @@
   "away": "Celta",
   "home_goals": 1,
   "away_goals": 1
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-18T17:30:00Z",
+  "home": "Frosinone",
+  "away": "Lazio",
+  "home_goals": 2,
+  "away_goals": 6
+ },
+ {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-18T19:30:00Z",
+  "home": "Bayern",
+  "away": "Bremen",
+  "home_goals": 2,
+  "away_goals": 0
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-18T19:45:00Z",
+  "home": "Lecce",
+  "away": "Inter",
+  "home_goals": 1,
+  "away_goals": 5
  }
 ]

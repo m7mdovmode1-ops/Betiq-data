@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:35:50Z",
+ "updated_at": "2026-12-20T11:52:16Z",
  "leagues": [
   {
    "code": "PL",
@@ -11,7 +11,7 @@
      "away": "Man City",
      "logo_home": "https://crests.football-data.org/67.png",
      "logo_away": "https://crests.football-data.org/65.png",
-     "prob_home": 0.311,
+     "prob_home": 0.31,
      "prob_draw": 0.236,
      "prob_away": 0.454,
      "xg_home": 1.38,
@@ -27,7 +27,7 @@
      "prob_first_away": 0.528,
      "prob_no_goal": 0.046,
      "prob_1x": 0.546,
-     "prob_x2": 0.689,
+     "prob_x2": 0.69,
      "prob_12": 0.764,
      "top_scores": [
       {
@@ -773,7 +773,7 @@
      "logo_away": "https://crests.football-data.org/113.png",
      "prob_home": 0.355,
      "prob_draw": 0.269,
-     "prob_away": 0.377,
+     "prob_away": 0.376,
      "xg_home": 1.24,
      "xg_away": 1.28,
      "likely_score": "1-1",
@@ -786,7 +786,7 @@
      "prob_first_home": 0.451,
      "prob_first_away": 0.468,
      "prob_no_goal": 0.08,
-     "prob_1x": 0.623,
+     "prob_1x": 0.624,
      "prob_x2": 0.645,
      "prob_12": 0.731,
      "top_scores": [
@@ -819,59 +819,6 @@
      }
     },
     {
-     "kickoff_utc": "2026-12-20T11:30:00Z",
-     "home": "Fiorentina",
-     "away": "Bologna",
-     "logo_home": "https://crests.football-data.org/99.png",
-     "logo_away": "https://crests.football-data.org/103.png",
-     "prob_home": 0.309,
-     "prob_draw": 0.267,
-     "prob_away": 0.424,
-     "xg_home": 1.14,
-     "xg_away": 1.38,
-     "likely_score": "1-1",
-     "prob_over25": 0.517,
-     "prob_btts": 0.553,
-     "prob_over15": 0.766,
-     "prob_over35": 0.289,
-     "prob_cs_home": 0.245,
-     "prob_cs_away": 0.29,
-     "prob_first_home": 0.416,
-     "prob_first_away": 0.504,
-     "prob_no_goal": 0.081,
-     "prob_1x": 0.576,
-     "prob_x2": 0.691,
-     "prob_12": 0.733,
-     "top_scores": [
-      {
-       "score": "1-1",
-       "prob": 0.127
-      },
-      {
-       "score": "0-1",
-       "prob": 0.111
-      },
-      {
-       "score": "1-0",
-       "prob": 0.092
-      }
-     ],
-     "form_home": "LWLLD",
-     "form_away": "LWDDW",
-     "table_home": {
-      "pos": 17,
-      "pts": 12,
-      "played": 15,
-      "gd": -11
-     },
-     "table_away": {
-      "pos": 8,
-      "pts": 22,
-      "played": 15,
-      "gd": 2
-     }
-    },
-    {
      "kickoff_utc": "2026-12-20T17:00:00Z",
      "home": "Genoa",
      "away": "Udinese",
@@ -890,7 +837,7 @@
      "prob_cs_home": 0.297,
      "prob_cs_away": 0.234,
      "prob_first_home": 0.502,
-     "prob_first_away": 0.414,
+     "prob_first_away": 0.415,
      "prob_no_goal": 0.083,
      "prob_1x": 0.691,
      "prob_x2": 0.578,
@@ -975,6 +922,59 @@
       "pts": 17,
       "played": 15,
       "gd": -10
+     }
+    },
+    {
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Venezia FC",
+     "away": "Monza",
+     "logo_home": "https://crests.football-data.org/454.png",
+     "logo_away": "https://crests.football-data.org/5911.png",
+     "prob_home": 0.248,
+     "prob_draw": 0.241,
+     "prob_away": 0.512,
+     "xg_home": 1.1,
+     "xg_away": 1.69,
+     "likely_score": "1-1",
+     "prob_over25": 0.545,
+     "prob_btts": 0.571,
+     "prob_over15": 0.785,
+     "prob_over35": 0.326,
+     "prob_cs_home": 0.196,
+     "prob_cs_away": 0.3,
+     "prob_first_home": 0.37,
+     "prob_first_away": 0.569,
+     "prob_no_goal": 0.061,
+     "prob_1x": 0.488,
+     "prob_x2": 0.752,
+     "prob_12": 0.759,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.114
+      },
+      {
+       "score": "0-1",
+       "prob": 0.103
+      },
+      {
+       "score": "1-2",
+       "prob": 0.097
+      }
+     ],
+     "form_home": "DWDLW",
+     "form_away": "WWLWL",
+     "table_home": {
+      "pos": 18,
+      "pts": 11,
+      "played": 15,
+      "gd": -16
+     },
+     "table_away": {
+      "pos": 14,
+      "pts": 16,
+      "played": 15,
+      "gd": -6
      }
     }
    ]
@@ -1984,16 +1984,6 @@
    "logo_home": "https://crests.football-data.org/721.png",
    "logo_away": "https://crests.football-data.org/4.png",
    "home_goals": 2,
-   "away_goals": 0
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-11-29T11:30:00Z",
-   "home": "Udinese",
-   "away": "Fiorentina",
-   "logo_home": "https://crests.football-data.org/115.png",
-   "logo_away": "https://crests.football-data.org/99.png",
-   "home_goals": 1,
    "away_goals": 0
   },
   {

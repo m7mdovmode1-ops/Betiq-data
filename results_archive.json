@@ -1638,5 +1638,141 @@
   "away": "Inter",
   "home_goals": 1,
   "away_goals": 5
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-19T12:30:00Z",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "home_goals": 1,
+  "away_goals": 4
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-19T13:00:00Z",
+  "home": "Sevilla FC",
+  "away": "Santander",
+  "home_goals": 4,
+  "away_goals": 0
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-19T14:00:00Z",
+  "home": "Sassuolo",
+  "away": "Parma",
+  "home_goals": 4,
+  "away_goals": 1
+ },
+ {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-19T14:30:00Z",
+  "home": "Elversberg",
+  "away": "HSV",
+  "home_goals": 1,
+  "away_goals": 1
+ },
+ {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-19T14:30:00Z",
+  "home": "Leverkusen",
+  "away": "Frankfurt",
+  "home_goals": 4,
+  "away_goals": 1
+ },
+ {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-19T14:30:00Z",
+  "home": "Mainz",
+  "away": "1. FC Köln",
+  "home_goals": 2,
+  "away_goals": 2
+ },
+ {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-19T14:30:00Z",
+  "home": "Augsburg",
+  "away": "SC Paderborn",
+  "home_goals": 3,
+  "away_goals": 2
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-19T15:00:00Z",
+  "home": "Leeds United",
+  "away": "Fulham",
+  "home_goals": 3,
+  "away_goals": 0
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-19T15:00:00Z",
+  "home": "Man City",
+  "away": "Hull City",
+  "home_goals": 2,
+  "away_goals": 1
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-19T15:00:00Z",
+  "home": "Bournemouth",
+  "away": "Coventry City",
+  "home_goals": 1,
+  "away_goals": 1
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-19T15:15:00Z",
+  "home": "Valencia",
+  "away": "Espanyol",
+  "home_goals": 0,
+  "away_goals": 2
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-19T17:00:00Z",
+  "home": "Milan",
+  "away": "Como 1907",
+  "home_goals": 1,
+  "away_goals": 1
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-19T17:30:00Z",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "home_goals": 2,
+  "away_goals": 1
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-19T17:30:00Z",
+  "home": "Osasuna",
+  "away": "Villarreal",
+  "home_goals": 1,
+  "away_goals": 3
+ },
+ {
+  "league": "BL1",
+  "kickoff_utc": "2026-12-19T17:30:00Z",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "home_goals": 2,
+  "away_goals": 0
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-19T19:45:00Z",
+  "home": "Roma",
+  "away": "Juventus",
+  "home_goals": 0,
+  "away_goals": 3
+ },
+ {
+  "league": "PD",
+  "kickoff_utc": "2026-12-19T20:00:00Z",
+  "home": "Barça",
+  "away": "Real Sociedad",
+  "home_goals": 3,
+  "away_goals": 0
  }
 ]

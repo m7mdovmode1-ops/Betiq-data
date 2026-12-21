@@ -1776,6 +1776,14 @@
   "away_goals": 0
  },
  {
+  "league": "SA",
+  "kickoff_utc": "2026-12-20T11:30:00Z",
+  "home": "Fiorentina",
+  "away": "Bologna",
+  "home_goals": 1,
+  "away_goals": 3
+ },
+ {
   "league": "PD",
   "kickoff_utc": "2026-12-20T13:00:00Z",
   "home": "Rayo Vallecano",
@@ -1805,6 +1813,22 @@
   "home": "Sunderland",
   "away": "Crystal Palace",
   "home_goals": 2,
+  "away_goals": 2
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-20T14:00:00Z",
+  "home": "Torino",
+  "away": "Cagliari",
+  "home_goals": 1,
+  "away_goals": 0
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-20T14:00:00Z",
+  "home": "Venezia FC",
+  "away": "Monza",
+  "home_goals": 1,
   "away_goals": 2
  },
  {
@@ -1840,6 +1864,14 @@
   "away_goals": 5
  },
  {
+  "league": "SA",
+  "kickoff_utc": "2026-12-20T17:00:00Z",
+  "home": "Genoa",
+  "away": "Udinese",
+  "home_goals": 0,
+  "away_goals": 2
+ },
+ {
   "league": "PD",
   "kickoff_utc": "2026-12-20T17:30:00Z",
   "home": "Getafe",
@@ -1862,6 +1894,14 @@
   "away": "M'gladbach",
   "home_goals": 2,
   "away_goals": 1
+ },
+ {
+  "league": "SA",
+  "kickoff_utc": "2026-12-20T19:45:00Z",
+  "home": "Atalanta",
+  "away": "Napoli",
+  "home_goals": 2,
+  "away_goals": 2
  },
  {
   "league": "PD",

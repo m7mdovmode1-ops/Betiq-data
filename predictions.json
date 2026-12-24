@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T02:18:40Z",
+ "updated_at": "2026-12-24T13:34:10Z",
  "leagues": [
   {
    "code": "PL",
@@ -76,7 +76,7 @@
      "prob_over35": 0.27,
      "prob_cs_home": 0.32,
      "prob_cs_away": 0.236,
-     "prob_first_home": 0.517,
+     "prob_first_home": 0.516,
      "prob_first_away": 0.391,
      "prob_no_goal": 0.093,
      "prob_1x": 0.716,

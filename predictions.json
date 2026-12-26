@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T13:25:19Z",
+ "updated_at": "2026-12-26T02:05:38Z",
  "leagues": [
   {
    "code": "PL",
@@ -24,7 +24,7 @@
      "prob_cs_home": 0.195,
      "prob_cs_away": 0.231,
      "prob_first_home": 0.427,
-     "prob_first_away": 0.527,
+     "prob_first_away": 0.526,
      "prob_no_goal": 0.046,
      "prob_1x": 0.549,
      "prob_x2": 0.688,
@@ -76,7 +76,7 @@
      "prob_over35": 0.27,
      "prob_cs_home": 0.32,
      "prob_cs_away": 0.236,
-     "prob_first_home": 0.516,
+     "prob_first_home": 0.517,
      "prob_first_away": 0.391,
      "prob_no_goal": 0.093,
      "prob_1x": 0.716,
@@ -649,16 +649,6 @@
   },
   {
    "league": "PD",
-   "kickoff_utc": "2026-12-04T20:00:00Z",
-   "home": "Alavés",
-   "away": "Espanyol",
-   "logo_home": "https://crests.football-data.org/263.png",
-   "logo_away": "https://crests.football-data.org/80.png",
-   "home_goals": 2,
-   "away_goals": 2
-  },
-  {
-   "league": "PD",
    "kickoff_utc": "2026-12-05T13:00:00Z",
    "home": "Santander",
    "away": "Deportivo",
@@ -959,16 +949,6 @@
   },
   {
    "league": "BL1",
-   "kickoff_utc": "2026-12-04T19:30:00Z",
-   "home": "Bayern",
-   "away": "SC Paderborn",
-   "logo_home": "https://crests.football-data.org/5.png",
-   "logo_away": "https://crests.football-data.org/29.png",
-   "home_goals": 1,
-   "away_goals": 0
-  },
-  {
-   "league": "BL1",
    "kickoff_utc": "2026-12-05T14:30:00Z",
    "home": "Union Berlin",
    "away": "HSV",
@@ -1226,16 +1206,6 @@
    "logo_away": "https://crests.football-data.org/18.png",
    "home_goals": 2,
    "away_goals": 1
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-12-04T19:45:00Z",
-   "home": "Bologna",
-   "away": "Roma",
-   "logo_home": "https://crests.football-data.org/103.png",
-   "logo_away": "https://crests.football-data.org/100.png",
-   "home_goals": 1,
-   "away_goals": 0
   },
   {
    "league": "SA",
@@ -1525,16 +1495,6 @@
    "logo_home": "https://crests.football-data.org/102.png",
    "logo_away": "https://crests.football-data.org/113.png",
    "home_goals": 2,
-   "away_goals": 2
-  },
-  {
-   "league": "FL1",
-   "kickoff_utc": "2026-12-04T19:45:00Z",
-   "home": "Toulouse",
-   "away": "PSG",
-   "logo_home": "https://crests.football-data.org/511.png",
-   "logo_away": "https://crests.football-data.org/524.png",
-   "home_goals": 0,
    "away_goals": 2
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:16:59Z",
+ "updated_at": "2026-12-27T12:55:05Z",
  "leagues": [
   {
    "code": "PL",
@@ -64,9 +64,9 @@
      "away": "Liverpool",
      "logo_home": "https://crests.football-data.org/58.png",
      "logo_away": "https://crests.football-data.org/64.png",
-     "prob_home": 0.446,
+     "prob_home": 0.445,
      "prob_draw": 0.241,
-     "prob_away": 0.313,
+     "prob_away": 0.314,
      "xg_home": 1.64,
      "xg_away": 1.34,
      "likely_score": "1-1",
@@ -79,8 +79,8 @@
      "prob_first_home": 0.522,
      "prob_first_away": 0.427,
      "prob_no_goal": 0.051,
-     "prob_1x": 0.687,
-     "prob_x2": 0.554,
+     "prob_1x": 0.686,
+     "prob_x2": 0.555,
      "prob_12": 0.759,
      "top_scores": [
       {
@@ -390,7 +390,7 @@
      "logo_away": "https://crests.football-data.org/78.png",
      "prob_home": 0.244,
      "prob_draw": 0.235,
-     "prob_away": 0.521,
+     "prob_away": 0.52,
      "xg_home": 1.13,
      "xg_away": 1.76,
      "likely_score": "1-1",
@@ -400,10 +400,10 @@
      "prob_over35": 0.338,
      "prob_cs_home": 0.187,
      "prob_cs_away": 0.293,
-     "prob_first_home": 0.369,
+     "prob_first_home": 0.37,
      "prob_first_away": 0.575,
      "prob_no_goal": 0.056,
-     "prob_1x": 0.479,
+     "prob_1x": 0.48,
      "prob_x2": 0.756,
      "prob_12": 0.765,
      "top_scores": [
@@ -671,11 +671,11 @@
      "xg_away": 1.91,
      "likely_score": "1-1",
      "prob_over25": 0.558,
-     "prob_btts": 0.571,
+     "prob_btts": 0.572,
      "prob_over15": 0.793,
      "prob_over35": 0.344,
      "prob_cs_home": 0.167,
-     "prob_cs_away": 0.324,
+     "prob_cs_away": 0.323,
      "prob_first_home": 0.331,
      "prob_first_away": 0.616,
      "prob_no_goal": 0.053,
@@ -712,54 +712,54 @@
      }
     },
     {
-     "kickoff_utc": "2027-01-02T11:30:00Z",
-     "home": "Cagliari",
-     "away": "Genoa",
-     "logo_home": "https://crests.football-data.org/104.png",
-     "logo_away": "https://crests.football-data.org/107.png",
-     "prob_home": 0.361,
-     "prob_draw": 0.31,
-     "prob_away": 0.329,
-     "xg_home": 1.02,
-     "xg_away": 0.96,
-     "likely_score": "1-0",
-     "prob_over25": 0.458,
-     "prob_btts": 0.497,
-     "prob_over15": 0.725,
-     "prob_over35": 0.214,
-     "prob_cs_home": 0.336,
-     "prob_cs_away": 0.324,
-     "prob_first_home": 0.445,
-     "prob_first_away": 0.418,
-     "prob_no_goal": 0.137,
-     "prob_1x": 0.671,
-     "prob_x2": 0.639,
-     "prob_12": 0.69,
+     "kickoff_utc": "2027-01-03T11:30:00Z",
+     "home": "Inter",
+     "away": "Sassuolo",
+     "logo_home": "https://crests.football-data.org/108.png",
+     "logo_away": "https://crests.football-data.org/471.png",
+     "prob_home": 0.777,
+     "prob_draw": 0.124,
+     "prob_away": 0.099,
+     "xg_home": 3.29,
+     "xg_away": 1.19,
+     "likely_score": "3-1",
+     "prob_over25": 0.677,
+     "prob_btts": 0.632,
+     "prob_over15": 0.867,
+     "prob_over35": 0.526,
+     "prob_cs_home": 0.283,
+     "prob_cs_away": 0.039,
+     "prob_first_home": 0.726,
+     "prob_first_away": 0.262,
+     "prob_no_goal": 0.011,
+     "prob_1x": 0.901,
+     "prob_x2": 0.223,
+     "prob_12": 0.876,
      "top_scores": [
       {
-       "score": "1-0",
-       "prob": 0.14
+       "score": "3-1",
+       "prob": 0.08
       },
       {
-       "score": "0-0",
-       "prob": 0.137
+       "score": "2-1",
+       "prob": 0.073
       },
       {
-       "score": "1-1",
-       "prob": 0.135
+       "score": "3-0",
+       "prob": 0.068
       }
      ],
-     "form_home": "LDLLL",
-     "form_away": "LLDLW",
+     "form_home": "WDDWD",
+     "form_away": "WWLDL",
      "table_home": {
-      "pos": 13,
-      "pts": 17,
+      "pos": 2,
+      "pts": 37,
       "played": 16,
-      "gd": -11
+      "gd": 23
      },
      "table_away": {
-      "pos": 14,
-      "pts": 17,
+      "pos": 15,
+      "pts": 15,
       "played": 16,
       "gd": -12
      }
@@ -1692,16 +1692,6 @@
    "logo_away": "https://crests.football-data.org/18.png",
    "home_goals": 2,
    "away_goals": 1
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-12-06T11:30:00Z",
-   "home": "Genoa",
-   "away": "Torino",
-   "logo_home": "https://crests.football-data.org/107.png",
-   "logo_away": "https://crests.football-data.org/586.png",
-   "home_goals": 2,
-   "away_goals": 2
   },
   {
    "league": "SA",

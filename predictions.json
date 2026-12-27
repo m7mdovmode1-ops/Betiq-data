@@ -1,167 +1,220 @@
 {
- "updated_at": "2026-12-26T12:43:28Z",
+ "updated_at": "2026-12-27T01:16:59Z",
  "leagues": [
   {
    "code": "PL",
    "name": "الدوري الإنجليزي",
    "matches": [
     {
-     "kickoff_utc": "2026-12-26T20:00:00Z",
-     "home": "Newcastle",
-     "away": "Man City",
-     "logo_home": "https://crests.football-data.org/67.png",
-     "logo_away": "https://crests.football-data.org/65.png",
-     "prob_home": 0.312,
-     "prob_draw": 0.237,
-     "prob_away": 0.451,
-     "xg_home": 1.38,
-     "xg_away": 1.7,
-     "likely_score": "1-1",
-     "prob_over25": 0.57,
-     "prob_btts": 0.603,
-     "prob_over15": 0.801,
-     "prob_over35": 0.362,
-     "prob_cs_home": 0.195,
-     "prob_cs_away": 0.231,
-     "prob_first_home": 0.427,
-     "prob_first_away": 0.527,
-     "prob_no_goal": 0.046,
-     "prob_1x": 0.549,
-     "prob_x2": 0.688,
-     "prob_12": 0.763,
-     "top_scores": [
-      {
-       "score": "1-1",
-       "prob": 0.108
-      },
-      {
-       "score": "1-2",
-       "prob": 0.092
-      },
-      {
-       "score": "0-1",
-       "prob": 0.079
-      }
-     ],
-     "form_home": "WWLWW",
-     "form_away": "WDDWD",
-     "table_home": {
-      "pos": 8,
-      "pts": 25,
-      "played": 16,
-      "gd": 4
-     },
-     "table_away": {
-      "pos": 2,
-      "pts": 31,
-      "played": 16,
-      "gd": 11
-     }
-    },
-    {
-     "kickoff_utc": "2026-12-26T17:30:00Z",
-     "home": "Hull City",
-     "away": "Liverpool",
-     "logo_home": "https://crests.football-data.org/322.png",
-     "logo_away": "https://crests.football-data.org/64.png",
-     "prob_home": 0.443,
-     "prob_draw": 0.273,
-     "prob_away": 0.284,
-     "xg_home": 1.35,
-     "xg_away": 1.03,
-     "likely_score": "1-1",
-     "prob_over25": 0.503,
-     "prob_btts": 0.537,
-     "prob_over15": 0.757,
-     "prob_over35": 0.27,
-     "prob_cs_home": 0.32,
-     "prob_cs_away": 0.236,
-     "prob_first_home": 0.516,
-     "prob_first_away": 0.391,
-     "prob_no_goal": 0.093,
-     "prob_1x": 0.716,
-     "prob_x2": 0.557,
-     "prob_12": 0.727,
-     "top_scores": [
-      {
-       "score": "1-1",
-       "prob": 0.129
-      },
-      {
-       "score": "1-0",
-       "prob": 0.125
-      },
-      {
-       "score": "0-1",
-       "prob": 0.095
-      }
-     ],
-     "form_home": "LWWDW",
-     "form_away": "WDLWD",
-     "table_home": {
-      "pos": 9,
-      "pts": 24,
-      "played": 16,
-      "gd": 6
-     },
-     "table_away": {
-      "pos": 4,
-      "pts": 29,
-      "played": 16,
-      "gd": 7
-     }
-    },
-    {
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Fulham",
+     "kickoff_utc": "2026-12-29T19:30:00Z",
+     "home": "Tottenham",
      "away": "Brighton Hove",
-     "logo_home": "https://crests.football-data.org/63.png",
+     "logo_home": "https://crests.football-data.org/73.png",
      "logo_away": "https://crests.football-data.org/397.png",
-     "prob_home": 0.231,
+     "prob_home": 0.239,
      "prob_draw": 0.277,
-     "prob_away": 0.492,
-     "xg_home": 0.85,
-     "xg_away": 1.37,
+     "prob_away": 0.484,
+     "xg_home": 0.87,
+     "xg_away": 1.36,
      "likely_score": "0-1",
-     "prob_over25": 0.486,
-     "prob_btts": 0.513,
-     "prob_over15": 0.745,
-     "prob_over35": 0.247,
-     "prob_cs_home": 0.247,
-     "prob_cs_away": 0.386,
-     "prob_first_home": 0.34,
-     "prob_first_away": 0.551,
-     "prob_no_goal": 0.109,
-     "prob_1x": 0.508,
-     "prob_x2": 0.769,
+     "prob_over25": 0.487,
+     "prob_btts": 0.515,
+     "prob_over15": 0.746,
+     "prob_over35": 0.249,
+     "prob_cs_home": 0.248,
+     "prob_cs_away": 0.377,
+     "prob_first_home": 0.347,
+     "prob_first_away": 0.545,
+     "prob_no_goal": 0.107,
+     "prob_1x": 0.516,
+     "prob_x2": 0.761,
      "prob_12": 0.723,
      "top_scores": [
       {
        "score": "0-1",
-       "prob": 0.149
+       "prob": 0.146
       },
       {
        "score": "1-1",
-       "prob": 0.126
+       "prob": 0.127
       },
       {
        "score": "0-0",
-       "prob": 0.109
+       "prob": 0.107
       }
      ],
-     "form_home": "LLDDL",
-     "form_away": "WWDDL",
+     "form_home": "WLLDD",
+     "form_away": "WWWDD",
      "table_home": {
-      "pos": 17,
-      "pts": 13,
-      "played": 16,
-      "gd": -8
+      "pos": 11,
+      "pts": 23,
+      "played": 17,
+      "gd": 1
      },
      "table_away": {
       "pos": 3,
+      "pts": 33,
+      "played": 17,
+      "gd": 25
+     }
+    },
+    {
+     "kickoff_utc": "2026-12-30T20:15:00Z",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "logo_home": "https://crests.football-data.org/58.png",
+     "logo_away": "https://crests.football-data.org/64.png",
+     "prob_home": 0.446,
+     "prob_draw": 0.241,
+     "prob_away": 0.313,
+     "xg_home": 1.64,
+     "xg_away": 1.34,
+     "likely_score": "1-1",
+     "prob_over25": 0.561,
+     "prob_btts": 0.595,
+     "prob_over15": 0.796,
+     "prob_over35": 0.35,
+     "prob_cs_home": 0.253,
+     "prob_cs_away": 0.18,
+     "prob_first_home": 0.522,
+     "prob_first_away": 0.427,
+     "prob_no_goal": 0.051,
+     "prob_1x": 0.687,
+     "prob_x2": 0.554,
+     "prob_12": 0.759,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.112
+      },
+      {
+       "score": "2-1",
+       "prob": 0.092
+      },
+      {
+       "score": "1-0",
+       "prob": 0.083
+      }
+     ],
+     "form_home": "WWWDW",
+     "form_away": "DWDLW",
+     "table_home": {
+      "pos": 5,
+      "pts": 28,
+      "played": 17,
+      "gd": 8
+     },
+     "table_away": {
+      "pos": 4,
       "pts": 30,
-      "played": 16,
-      "gd": 21
+      "played": 17,
+      "gd": 7
+     }
+    },
+    {
+     "kickoff_utc": "2026-12-29T19:30:00Z",
+     "home": "Hull City",
+     "away": "Leeds United",
+     "logo_home": "https://crests.football-data.org/322.png",
+     "logo_away": "https://crests.football-data.org/341.png",
+     "prob_home": 0.439,
+     "prob_draw": 0.296,
+     "prob_away": 0.265,
+     "xg_home": 1.21,
+     "xg_away": 0.87,
+     "likely_score": "1-0",
+     "prob_over25": 0.469,
+     "prob_btts": 0.503,
+     "prob_over15": 0.733,
+     "prob_over35": 0.227,
+     "prob_cs_home": 0.362,
+     "prob_cs_away": 0.271,
+     "prob_first_home": 0.509,
+     "prob_first_away": 0.366,
+     "prob_no_goal": 0.126,
+     "prob_1x": 0.735,
+     "prob_x2": 0.561,
+     "prob_12": 0.704,
+     "top_scores": [
+      {
+       "score": "1-0",
+       "prob": 0.152
+      },
+      {
+       "score": "1-1",
+       "prob": 0.132
+      },
+      {
+       "score": "0-0",
+       "prob": 0.126
+      }
+     ],
+     "form_home": "DLWWD",
+     "form_away": "LWDWL",
+     "table_home": {
+      "pos": 8,
+      "pts": 25,
+      "played": 17,
+      "gd": 6
+     },
+     "table_away": {
+      "pos": 6,
+      "pts": 27,
+      "played": 17,
+      "gd": 8
+     }
+    },
+    {
+     "kickoff_utc": "2026-12-29T20:15:00Z",
+     "home": "Everton",
+     "away": "Man City",
+     "logo_home": "https://crests.football-data.org/62.png",
+     "logo_away": "https://crests.football-data.org/65.png",
+     "prob_home": 0.228,
+     "prob_draw": 0.233,
+     "prob_away": 0.539,
+     "xg_home": 1.07,
+     "xg_away": 1.78,
+     "likely_score": "1-1",
+     "prob_over25": 0.549,
+     "prob_btts": 0.571,
+     "prob_over15": 0.788,
+     "prob_over35": 0.332,
+     "prob_cs_home": 0.184,
+     "prob_cs_away": 0.31,
+     "prob_first_home": 0.354,
+     "prob_first_away": 0.588,
+     "prob_no_goal": 0.058,
+     "prob_1x": 0.461,
+     "prob_x2": 0.772,
+     "prob_12": 0.767,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.11
+      },
+      {
+       "score": "0-1",
+       "prob": 0.103
+      },
+      {
+       "score": "1-2",
+       "prob": 0.098
+      }
+     ],
+     "form_home": "LLLDL",
+     "form_away": "WWDDW",
+     "table_home": {
+      "pos": 14,
+      "pts": 18,
+      "played": 17,
+      "gd": -7
+     },
+     "table_away": {
+      "pos": 2,
+      "pts": 34,
+      "played": 17,
+      "gd": 12
      }
     },
     {
@@ -170,24 +223,24 @@
      "away": "Arsenal",
      "logo_home": "https://crests.football-data.org/354.png",
      "logo_away": "https://crests.football-data.org/57.png",
-     "prob_home": 0.149,
-     "prob_draw": 0.201,
-     "prob_away": 0.651,
+     "prob_home": 0.146,
+     "prob_draw": 0.198,
+     "prob_away": 0.655,
      "xg_home": 0.87,
-     "xg_away": 2.07,
+     "xg_away": 2.09,
      "likely_score": "0-2",
-     "prob_over25": 0.558,
-     "prob_btts": 0.553,
-     "prob_over15": 0.794,
-     "prob_over35": 0.345,
-     "prob_cs_home": 0.149,
-     "prob_cs_away": 0.375,
-     "prob_first_home": 0.281,
-     "prob_first_away": 0.666,
-     "prob_no_goal": 0.053,
-     "prob_1x": 0.349,
-     "prob_x2": 0.851,
-     "prob_12": 0.799,
+     "prob_over25": 0.56,
+     "prob_btts": 0.554,
+     "prob_over15": 0.795,
+     "prob_over35": 0.348,
+     "prob_cs_home": 0.147,
+     "prob_cs_away": 0.376,
+     "prob_first_home": 0.279,
+     "prob_first_away": 0.669,
+     "prob_no_goal": 0.052,
+     "prob_1x": 0.345,
+     "prob_x2": 0.854,
+     "prob_12": 0.802,
      "top_scores": [
       {
        "score": "0-2",
@@ -195,17 +248,17 @@
       },
       {
        "score": "0-1",
-       "prob": 0.109
+       "prob": 0.108
       },
       {
        "score": "1-2",
-       "prob": 0.099
+       "prob": 0.098
       }
      ],
      "form_home": "DWDLL",
      "form_away": "WWDDD",
      "table_home": {
-      "pos": 18,
+      "pos": 19,
       "pts": 12,
       "played": 16,
       "gd": -16
@@ -218,86 +271,33 @@
      }
     },
     {
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Tottenham",
-     "away": "Bournemouth",
-     "logo_home": "https://crests.football-data.org/73.png",
-     "logo_away": "https://crests.football-data.org/bournemouth.png",
-     "prob_home": 0.376,
-     "prob_draw": 0.273,
-     "prob_away": 0.351,
-     "xg_home": 1.25,
-     "xg_away": 1.2,
-     "likely_score": "1-1",
-     "prob_over25": 0.51,
-     "prob_btts": 0.548,
-     "prob_over15": 0.762,
-     "prob_over35": 0.279,
-     "prob_cs_home": 0.281,
-     "prob_cs_away": 0.26,
-     "prob_first_home": 0.467,
-     "prob_first_away": 0.447,
-     "prob_no_goal": 0.086,
-     "prob_1x": 0.649,
-     "prob_x2": 0.624,
-     "prob_12": 0.727,
-     "top_scores": [
-      {
-       "score": "1-1",
-       "prob": 0.129
-      },
-      {
-       "score": "1-0",
-       "prob": 0.108
-      },
-      {
-       "score": "0-1",
-       "prob": 0.103
-      }
-     ],
-     "form_home": "LLDDW",
-     "form_away": "DLLDW",
-     "table_home": {
-      "pos": 12,
-      "pts": 20,
-      "played": 16,
-      "gd": 0
-     },
-     "table_away": {
-      "pos": 11,
-      "pts": 23,
-      "played": 16,
-      "gd": 0
-     }
-    },
-    {
      "kickoff_utc": "2026-12-27T16:30:00Z",
      "home": "Man United",
      "away": "Nottingham",
      "logo_home": "https://crests.football-data.org/66.png",
      "logo_away": "https://crests.football-data.org/351.png",
-     "prob_home": 0.442,
+     "prob_home": 0.437,
      "prob_draw": 0.241,
-     "prob_away": 0.317,
-     "xg_home": 1.64,
-     "xg_away": 1.35,
+     "prob_away": 0.323,
+     "xg_home": 1.63,
+     "xg_away": 1.37,
      "likely_score": "1-1",
-     "prob_over25": 0.562,
-     "prob_btts": 0.596,
-     "prob_over15": 0.796,
-     "prob_over35": 0.35,
-     "prob_cs_home": 0.251,
+     "prob_over25": 0.564,
+     "prob_btts": 0.598,
+     "prob_over15": 0.797,
+     "prob_over35": 0.353,
+     "prob_cs_home": 0.247,
      "prob_cs_away": 0.181,
-     "prob_first_home": 0.52,
-     "prob_first_away": 0.429,
-     "prob_no_goal": 0.051,
-     "prob_1x": 0.683,
-     "prob_x2": 0.558,
+     "prob_first_home": 0.516,
+     "prob_first_away": 0.434,
+     "prob_no_goal": 0.05,
+     "prob_1x": 0.677,
+     "prob_x2": 0.563,
      "prob_12": 0.759,
      "top_scores": [
       {
        "score": "1-1",
-       "prob": 0.112
+       "prob": 0.111
       },
       {
        "score": "2-1",
@@ -305,7 +305,7 @@
       },
       {
        "score": "1-0",
-       "prob": 0.083
+       "prob": 0.081
       }
      ],
      "form_home": "LLWLL",
@@ -328,7 +328,220 @@
   {
    "code": "PD",
    "name": "الدوري الإسباني",
-   "matches": []
+   "matches": [
+    {
+     "kickoff_utc": "2027-01-02T20:00:00Z",
+     "home": "Espanyol",
+     "away": "Barça",
+     "logo_home": "https://crests.football-data.org/80.png",
+     "logo_away": "https://crests.football-data.org/81.png",
+     "prob_home": 0.129,
+     "prob_draw": 0.177,
+     "prob_away": 0.693,
+     "xg_home": 0.91,
+     "xg_away": 2.34,
+     "likely_score": "0-2",
+     "prob_over25": 0.584,
+     "prob_btts": 0.567,
+     "prob_over15": 0.811,
+     "prob_over35": 0.383,
+     "prob_cs_home": 0.124,
+     "prob_cs_away": 0.364,
+     "prob_first_home": 0.268,
+     "prob_first_away": 0.693,
+     "prob_no_goal": 0.039,
+     "prob_1x": 0.307,
+     "prob_x2": 0.871,
+     "prob_12": 0.823,
+     "top_scores": [
+      {
+       "score": "0-2",
+       "prob": 0.107
+      },
+      {
+       "score": "1-2",
+       "prob": 0.097
+      },
+      {
+       "score": "0-1",
+       "prob": 0.091
+      }
+     ],
+     "form_home": "WDDDW",
+     "form_away": "WWWWW",
+     "table_home": {
+      "pos": 10,
+      "pts": 21,
+      "played": 17,
+      "gd": 2
+     },
+     "table_away": {
+      "pos": 1,
+      "pts": 51,
+      "played": 18,
+      "gd": 53
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T13:00:00Z",
+     "home": "Rayo Vallecano",
+     "away": "Atleti",
+     "logo_home": "https://crests.football-data.org/87.png",
+     "logo_away": "https://crests.football-data.org/78.png",
+     "prob_home": 0.244,
+     "prob_draw": 0.235,
+     "prob_away": 0.521,
+     "xg_home": 1.13,
+     "xg_away": 1.76,
+     "likely_score": "1-1",
+     "prob_over25": 0.553,
+     "prob_btts": 0.578,
+     "prob_over15": 0.79,
+     "prob_over35": 0.338,
+     "prob_cs_home": 0.187,
+     "prob_cs_away": 0.293,
+     "prob_first_home": 0.369,
+     "prob_first_away": 0.575,
+     "prob_no_goal": 0.056,
+     "prob_1x": 0.479,
+     "prob_x2": 0.756,
+     "prob_12": 0.765,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.111
+      },
+      {
+       "score": "0-1",
+       "prob": 0.098
+      },
+      {
+       "score": "1-2",
+       "prob": 0.097
+      }
+     ],
+     "form_home": "WLLWW",
+     "form_away": "WDLLW",
+     "table_home": {
+      "pos": 11,
+      "pts": 21,
+      "played": 17,
+      "gd": -11
+     },
+     "table_away": {
+      "pos": 3,
+      "pts": 38,
+      "played": 18,
+      "gd": 17
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T15:15:00Z",
+     "home": "Levante",
+     "away": "Valencia",
+     "logo_home": "https://crests.football-data.org/88.png",
+     "logo_away": "https://crests.football-data.org/95.png",
+     "prob_home": 0.415,
+     "prob_draw": 0.261,
+     "prob_away": 0.324,
+     "xg_home": 1.41,
+     "xg_away": 1.21,
+     "likely_score": "1-1",
+     "prob_over25": 0.528,
+     "prob_btts": 0.564,
+     "prob_over15": 0.773,
+     "prob_over35": 0.302,
+     "prob_cs_home": 0.278,
+     "prob_cs_away": 0.224,
+     "prob_first_home": 0.498,
+     "prob_first_away": 0.429,
+     "prob_no_goal": 0.073,
+     "prob_1x": 0.676,
+     "prob_x2": 0.585,
+     "prob_12": 0.739,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.124
+      },
+      {
+       "score": "1-0",
+       "prob": 0.102
+      },
+      {
+       "score": "0-1",
+       "prob": 0.088
+      }
+     ],
+     "form_home": "LDLLD",
+     "form_away": "LDWDW",
+     "table_home": {
+      "pos": 18,
+      "pts": 13,
+      "played": 17,
+      "gd": -9
+     },
+     "table_away": {
+      "pos": 15,
+      "pts": 17,
+      "played": 17,
+      "gd": -10
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T17:30:00Z",
+     "home": "Real Sociedad",
+     "away": "Osasuna",
+     "logo_home": "https://crests.football-data.org/92.png",
+     "logo_away": "https://crests.football-data.org/79.png",
+     "prob_home": 0.555,
+     "prob_draw": 0.214,
+     "prob_away": 0.231,
+     "xg_home": 2.03,
+     "xg_away": 1.24,
+     "likely_score": "2-1",
+     "prob_over25": 0.587,
+     "prob_btts": 0.607,
+     "prob_over15": 0.812,
+     "prob_over35": 0.387,
+     "prob_cs_home": 0.271,
+     "prob_cs_away": 0.125,
+     "prob_first_home": 0.596,
+     "prob_first_away": 0.366,
+     "prob_no_goal": 0.038,
+     "prob_1x": 0.769,
+     "prob_x2": 0.445,
+     "prob_12": 0.786,
+     "top_scores": [
+      {
+       "score": "2-1",
+       "prob": 0.097
+      },
+      {
+       "score": "1-1",
+       "prob": 0.096
+      },
+      {
+       "score": "2-0",
+       "prob": 0.078
+      }
+     ],
+     "form_home": "LWLLL",
+     "form_away": "LLWDW",
+     "table_home": {
+      "pos": 8,
+      "pts": 25,
+      "played": 18,
+      "gd": -9
+     },
+     "table_away": {
+      "pos": 14,
+      "pts": 19,
+      "played": 17,
+      "gd": -15
+     }
+    }
+   ]
   },
   {
    "code": "BL1",
@@ -339,6 +552,165 @@
    "code": "SA",
    "name": "الدوري الإيطالي",
    "matches": [
+    {
+     "kickoff_utc": "2027-01-02T17:00:00Z",
+     "home": "Roma",
+     "away": "Frosinone",
+     "logo_home": "https://crests.football-data.org/100.png",
+     "logo_away": "https://crests.football-data.org/470.png",
+     "prob_home": 0.684,
+     "prob_draw": 0.151,
+     "prob_away": 0.165,
+     "xg_home": 3.11,
+     "xg_away": 1.56,
+     "likely_score": "3-1",
+     "prob_over25": 0.69,
+     "prob_btts": 0.679,
+     "prob_over15": 0.875,
+     "prob_over35": 0.547,
+     "prob_cs_home": 0.215,
+     "prob_cs_away": 0.046,
+     "prob_first_home": 0.659,
+     "prob_first_away": 0.331,
+     "prob_no_goal": 0.009,
+     "prob_1x": 0.835,
+     "prob_x2": 0.316,
+     "prob_12": 0.849,
+     "top_scores": [
+      {
+       "score": "3-1",
+       "prob": 0.073
+      },
+      {
+       "score": "2-1",
+       "prob": 0.071
+      },
+      {
+       "score": "3-2",
+       "prob": 0.057
+      }
+     ],
+     "form_home": "LLLWW",
+     "form_away": "LWDWL",
+     "table_home": {
+      "pos": 4,
+      "pts": 33,
+      "played": 16,
+      "gd": 24
+     },
+     "table_away": {
+      "pos": 7,
+      "pts": 27,
+      "played": 16,
+      "gd": 5
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T19:45:00Z",
+     "home": "Monza",
+     "away": "Milan",
+     "logo_home": "https://crests.football-data.org/5911.png",
+     "logo_away": "https://crests.football-data.org/98.png",
+     "prob_home": 0.258,
+     "prob_draw": 0.22,
+     "prob_away": 0.522,
+     "xg_home": 1.31,
+     "xg_away": 1.95,
+     "likely_score": "1-1",
+     "prob_over25": 0.586,
+     "prob_btts": 0.611,
+     "prob_over15": 0.812,
+     "prob_over35": 0.385,
+     "prob_cs_home": 0.163,
+     "prob_cs_away": 0.245,
+     "prob_first_home": 0.387,
+     "prob_first_away": 0.574,
+     "prob_no_goal": 0.038,
+     "prob_1x": 0.478,
+     "prob_x2": 0.742,
+     "prob_12": 0.78,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.098
+      },
+      {
+       "score": "1-2",
+       "prob": 0.096
+      },
+      {
+       "score": "0-1",
+       "prob": 0.075
+      }
+     ],
+     "form_home": "WWWLW",
+     "form_away": "DDWWW",
+     "table_home": {
+      "pos": 12,
+      "pts": 19,
+      "played": 16,
+      "gd": -5
+     },
+     "table_away": {
+      "pos": 3,
+      "pts": 35,
+      "played": 16,
+      "gd": 16
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T14:00:00Z",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "logo_home": "https://crests.football-data.org/99.png",
+     "logo_away": "https://crests.football-data.org/110.png",
+     "prob_home": 0.199,
+     "prob_draw": 0.221,
+     "prob_away": 0.58,
+     "xg_home": 1.03,
+     "xg_away": 1.91,
+     "likely_score": "1-1",
+     "prob_over25": 0.558,
+     "prob_btts": 0.571,
+     "prob_over15": 0.793,
+     "prob_over35": 0.344,
+     "prob_cs_home": 0.167,
+     "prob_cs_away": 0.324,
+     "prob_first_home": 0.331,
+     "prob_first_away": 0.616,
+     "prob_no_goal": 0.053,
+     "prob_1x": 0.42,
+     "prob_x2": 0.801,
+     "prob_12": 0.779,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.104
+      },
+      {
+       "score": "0-1",
+       "prob": 0.101
+      },
+      {
+       "score": "1-2",
+       "prob": 0.099
+      }
+     ],
+     "form_home": "LLWLL",
+     "form_away": "WWDWW",
+     "table_home": {
+      "pos": 17,
+      "pts": 12,
+      "played": 16,
+      "gd": -13
+     },
+     "table_away": {
+      "pos": 1,
+      "pts": 42,
+      "played": 16,
+      "gd": 25
+     }
+    },
     {
      "kickoff_utc": "2027-01-02T11:30:00Z",
      "home": "Cagliari",
@@ -397,70 +769,170 @@
   {
    "code": "FL1",
    "name": "الدوري الفرنسي",
-   "matches": []
+   "matches": [
+    {
+     "kickoff_utc": "2027-01-02T16:00:00Z",
+     "home": "Brest",
+     "away": "Marseille",
+     "logo_home": "https://crests.football-data.org/512.png",
+     "logo_away": "https://crests.football-data.org/516.png",
+     "prob_home": 0.338,
+     "prob_draw": 0.236,
+     "prob_away": 0.427,
+     "xg_home": 1.46,
+     "xg_away": 1.67,
+     "likely_score": "1-1",
+     "prob_over25": 0.575,
+     "prob_btts": 0.609,
+     "prob_over15": 0.805,
+     "prob_over35": 0.369,
+     "prob_cs_home": 0.199,
+     "prob_cs_away": 0.213,
+     "prob_first_home": 0.447,
+     "prob_first_away": 0.51,
+     "prob_no_goal": 0.044,
+     "prob_1x": 0.573,
+     "prob_x2": 0.662,
+     "prob_12": 0.764,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.107
+      },
+      {
+       "score": "1-2",
+       "prob": 0.089
+      },
+      {
+       "score": "2-1",
+       "prob": 0.078
+      }
+     ],
+     "form_home": "LLWWW",
+     "form_away": "WWWLW",
+     "table_home": {
+      "pos": 9,
+      "pts": 21,
+      "played": 14,
+      "gd": 6
+     },
+     "table_away": {
+      "pos": 2,
+      "pts": 27,
+      "played": 14,
+      "gd": 11
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T20:00:00Z",
+     "home": "Monaco",
+     "away": "Nice",
+     "logo_home": "https://crests.football-data.org/548.png",
+     "logo_away": "https://crests.football-data.org/522.png",
+     "prob_home": 0.541,
+     "prob_draw": 0.221,
+     "prob_away": 0.239,
+     "xg_home": 1.94,
+     "xg_away": 1.22,
+     "likely_score": "1-1",
+     "prob_over25": 0.577,
+     "prob_btts": 0.599,
+     "prob_over15": 0.806,
+     "prob_over35": 0.373,
+     "prob_cs_home": 0.276,
+     "prob_cs_away": 0.136,
+     "prob_first_home": 0.587,
+     "prob_first_away": 0.37,
+     "prob_no_goal": 0.042,
+     "prob_1x": 0.761,
+     "prob_x2": 0.459,
+     "prob_12": 0.779,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.1
+      },
+      {
+       "score": "2-1",
+       "prob": 0.097
+      },
+      {
+       "score": "1-0",
+       "prob": 0.082
+      }
+     ],
+     "form_home": "LWWDD",
+     "form_away": "LLWLW",
+     "table_home": {
+      "pos": 5,
+      "pts": 23,
+      "played": 14,
+      "gd": 3
+     },
+     "table_away": {
+      "pos": 11,
+      "pts": 20,
+      "played": 14,
+      "gd": 3
+     }
+    },
+    {
+     "kickoff_utc": "2027-01-02T20:00:00Z",
+     "home": "Troyes",
+     "away": "Stade Rennais",
+     "logo_home": "https://crests.football-data.org/531.png",
+     "logo_away": "https://crests.football-data.org/529.png",
+     "prob_home": 0.277,
+     "prob_draw": 0.212,
+     "prob_away": 0.511,
+     "xg_home": 1.49,
+     "xg_away": 2.08,
+     "likely_score": "1-2",
+     "prob_over25": 0.611,
+     "prob_btts": 0.637,
+     "prob_over15": 0.828,
+     "prob_over35": 0.423,
+     "prob_cs_home": 0.149,
+     "prob_cs_away": 0.207,
+     "prob_first_home": 0.406,
+     "prob_first_away": 0.565,
+     "prob_no_goal": 0.028,
+     "prob_1x": 0.489,
+     "prob_x2": 0.723,
+     "prob_12": 0.788,
+     "top_scores": [
+      {
+       "score": "1-2",
+       "prob": 0.091
+      },
+      {
+       "score": "1-1",
+       "prob": 0.087
+      },
+      {
+       "score": "2-2",
+       "prob": 0.068
+      }
+     ],
+     "form_home": "WLLWL",
+     "form_away": "WWLDL",
+     "table_home": {
+      "pos": 14,
+      "pts": 14,
+      "played": 14,
+      "gd": -11
+     },
+     "table_away": {
+      "pos": 6,
+      "pts": 23,
+      "played": 14,
+      "gd": 2
+     }
+    }
+   ]
   }
  ],
  "results": [
-  {
-   "league": "PL",
-   "kickoff_utc": "2026-12-05T15:00:00Z",
-   "home": "Leeds United",
-   "away": "Ipswich Town",
-   "logo_home": "https://crests.football-data.org/341.png",
-   "logo_away": "https://crests.football-data.org/349.png",
-   "home_goals": 2,
-   "away_goals": 1
-  },
-  {
-   "league": "PL",
-   "kickoff_utc": "2026-12-05T15:00:00Z",
-   "home": "Bournemouth",
-   "away": "Hull City",
-   "logo_home": "https://crests.football-data.org/bournemouth.png",
-   "logo_away": "https://crests.football-data.org/322.png",
-   "home_goals": 0,
-   "away_goals": 2
-  },
-  {
-   "league": "PL",
-   "kickoff_utc": "2026-12-05T15:00:00Z",
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "logo_home": "https://crests.football-data.org/58.png",
-   "logo_away": "https://crests.football-data.org/354.png",
-   "home_goals": 3,
-   "away_goals": 3
-  },
-  {
-   "league": "PL",
-   "kickoff_utc": "2026-12-05T16:35:00Z",
-   "home": "Man United",
-   "away": "Coventry City",
-   "logo_home": "https://crests.football-data.org/66.png",
-   "logo_away": "https://crests.football-data.org/1076.png",
-   "home_goals": 3,
-   "away_goals": 1
-  },
-  {
-   "league": "PL",
-   "kickoff_utc": "2026-12-05T17:30:00Z",
-   "home": "Nottingham",
-   "away": "Brighton Hove",
-   "logo_home": "https://crests.football-data.org/351.png",
-   "logo_away": "https://crests.football-data.org/397.png",
-   "home_goals": 0,
-   "away_goals": 0
-  },
-  {
-   "league": "PL",
-   "kickoff_utc": "2026-12-05T20:00:00Z",
-   "home": "Brentford",
-   "away": "Man City",
-   "logo_home": "https://crests.football-data.org/402.png",
-   "logo_away": "https://crests.football-data.org/65.png",
-   "home_goals": 1,
-   "away_goals": 1
-  },
   {
    "league": "PL",
    "kickoff_utc": "2026-12-06T14:00:00Z",
@@ -692,44 +1164,74 @@
    "away_goals": 2
   },
   {
-   "league": "PD",
-   "kickoff_utc": "2026-12-05T13:00:00Z",
-   "home": "Santander",
-   "away": "Deportivo",
-   "logo_home": "https://crests.football-data.org/5335.png",
-   "logo_away": "https://crests.football-data.org/560.png",
-   "home_goals": 1,
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T12:30:00Z",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "logo_home": "https://crests.football-data.org/58.png",
+   "logo_away": "https://crests.football-data.org/341.png",
+   "home_goals": 2,
+   "away_goals": 0
+  },
+  {
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T15:00:00Z",
+   "home": "Everton",
+   "away": "Sunderland",
+   "logo_home": "https://crests.football-data.org/62.png",
+   "logo_away": "https://crests.football-data.org/71.png",
+   "home_goals": 0,
    "away_goals": 2
   },
   {
-   "league": "PD",
-   "kickoff_utc": "2026-12-05T15:15:00Z",
-   "home": "Rayo Vallecano",
-   "away": "Levante",
-   "logo_home": "https://crests.football-data.org/87.png",
-   "logo_away": "https://crests.football-data.org/88.png",
-   "home_goals": 2,
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T15:00:00Z",
+   "home": "Fulham",
+   "away": "Brighton Hove",
+   "logo_home": "https://crests.football-data.org/63.png",
+   "logo_away": "https://crests.football-data.org/397.png",
+   "home_goals": 0,
+   "away_goals": 4
+  },
+  {
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T15:00:00Z",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "logo_home": "https://crests.football-data.org/73.png",
+   "logo_away": "https://crests.football-data.org/bournemouth.png",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T15:00:00Z",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "logo_home": "https://crests.football-data.org/349.png",
+   "logo_away": "https://crests.football-data.org/402.png",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T17:30:00Z",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "logo_home": "https://crests.football-data.org/322.png",
+   "logo_away": "https://crests.football-data.org/64.png",
+   "home_goals": 1,
    "away_goals": 1
   },
   {
-   "league": "PD",
-   "kickoff_utc": "2026-12-05T17:30:00Z",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "logo_home": "https://crests.football-data.org/94.png",
-   "logo_away": "https://crests.football-data.org/92.png",
-   "home_goals": 3,
-   "away_goals": 1
-  },
-  {
-   "league": "PD",
-   "kickoff_utc": "2026-12-05T20:00:00Z",
-   "home": "Barça",
-   "away": "Celta",
-   "logo_home": "https://crests.football-data.org/81.png",
-   "logo_away": "https://crests.football-data.org/558.png",
-   "home_goals": 4,
-   "away_goals": 1
+   "league": "PL",
+   "kickoff_utc": "2026-12-26T20:00:00Z",
+   "home": "Newcastle",
+   "away": "Man City",
+   "logo_home": "https://crests.football-data.org/67.png",
+   "logo_away": "https://crests.football-data.org/65.png",
+   "home_goals": 1,
+   "away_goals": 2
   },
   {
    "league": "PD",
@@ -993,66 +1495,6 @@
   },
   {
    "league": "BL1",
-   "kickoff_utc": "2026-12-05T14:30:00Z",
-   "home": "Union Berlin",
-   "away": "HSV",
-   "logo_home": "https://crests.football-data.org/28.png",
-   "logo_away": "https://crests.football-data.org/7.png",
-   "home_goals": 1,
-   "away_goals": 2
-  },
-  {
-   "league": "BL1",
-   "kickoff_utc": "2026-12-05T14:30:00Z",
-   "home": "Leverkusen",
-   "away": "M'gladbach",
-   "logo_home": "https://crests.football-data.org/3.png",
-   "logo_away": "https://crests.football-data.org/18.png",
-   "home_goals": 3,
-   "away_goals": 1
-  },
-  {
-   "league": "BL1",
-   "kickoff_utc": "2026-12-05T14:30:00Z",
-   "home": "RB Leipzig",
-   "away": "Mainz",
-   "logo_home": "https://crests.football-data.org/721.png",
-   "logo_away": "https://crests.football-data.org/15.png",
-   "home_goals": 1,
-   "away_goals": 3
-  },
-  {
-   "league": "BL1",
-   "kickoff_utc": "2026-12-05T14:30:00Z",
-   "home": "Freiburg",
-   "away": "Hoffenheim",
-   "logo_home": "https://crests.football-data.org/17.png",
-   "logo_away": "https://crests.football-data.org/2.png",
-   "home_goals": 1,
-   "away_goals": 1
-  },
-  {
-   "league": "BL1",
-   "kickoff_utc": "2026-12-05T14:30:00Z",
-   "home": "Augsburg",
-   "away": "1. FC Köln",
-   "logo_home": "https://crests.football-data.org/16.png",
-   "logo_away": "https://crests.football-data.org/1.png",
-   "home_goals": 2,
-   "away_goals": 0
-  },
-  {
-   "league": "BL1",
-   "kickoff_utc": "2026-12-05T17:30:00Z",
-   "home": "Frankfurt",
-   "away": "Bremen",
-   "logo_home": "https://crests.football-data.org/19.png",
-   "logo_away": "https://crests.football-data.org/12.png",
-   "home_goals": 2,
-   "away_goals": 1
-  },
-  {
-   "league": "BL1",
    "kickoff_utc": "2026-12-06T14:30:00Z",
    "home": "Schalke",
    "away": "Dortmund",
@@ -1249,36 +1691,6 @@
    "logo_home": "https://crests.football-data.org/6.png",
    "logo_away": "https://crests.football-data.org/18.png",
    "home_goals": 2,
-   "away_goals": 1
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-12-05T14:00:00Z",
-   "home": "Monza",
-   "away": "Como 1907",
-   "logo_home": "https://crests.football-data.org/5911.png",
-   "logo_away": "https://crests.football-data.org/7397.png",
-   "home_goals": 2,
-   "away_goals": 0
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-12-05T17:00:00Z",
-   "home": "Frosinone",
-   "away": "Inter",
-   "logo_home": "https://crests.football-data.org/470.png",
-   "logo_away": "https://crests.football-data.org/108.png",
-   "home_goals": 4,
-   "away_goals": 4
-  },
-  {
-   "league": "SA",
-   "kickoff_utc": "2026-12-05T19:45:00Z",
-   "home": "Napoli",
-   "away": "Lecce",
-   "logo_home": "https://crests.football-data.org/113.png",
-   "logo_away": "https://crests.football-data.org/5890.png",
-   "home_goals": 0,
    "away_goals": 1
   },
   {
@@ -1540,56 +1952,6 @@
    "logo_away": "https://crests.football-data.org/113.png",
    "home_goals": 2,
    "away_goals": 2
-  },
-  {
-   "league": "FL1",
-   "kickoff_utc": "2026-12-05T16:15:00Z",
-   "home": "Lille",
-   "away": "Auxerre",
-   "logo_home": "https://crests.football-data.org/521.png",
-   "logo_away": "https://crests.football-data.org/519.png",
-   "home_goals": 1,
-   "away_goals": 1
-  },
-  {
-   "league": "FL1",
-   "kickoff_utc": "2026-12-05T19:45:00Z",
-   "home": "Monaco",
-   "away": "Angers SCO",
-   "logo_home": "https://crests.football-data.org/548.png",
-   "logo_away": "https://crests.football-data.org/532.png",
-   "home_goals": 2,
-   "away_goals": 1
-  },
-  {
-   "league": "FL1",
-   "kickoff_utc": "2026-12-05T19:45:00Z",
-   "home": "RC Lens",
-   "away": "Le Havre",
-   "logo_home": "https://crests.football-data.org/546.png",
-   "logo_away": "https://crests.football-data.org/533.png",
-   "home_goals": 0,
-   "away_goals": 1
-  },
-  {
-   "league": "FL1",
-   "kickoff_utc": "2026-12-05T19:45:00Z",
-   "home": "Strasbourg",
-   "away": "Lorient",
-   "logo_home": "https://crests.football-data.org/576.png",
-   "logo_away": "https://crests.football-data.org/525.png",
-   "home_goals": 0,
-   "away_goals": 2
-  },
-  {
-   "league": "FL1",
-   "kickoff_utc": "2026-12-05T19:45:00Z",
-   "home": "Paris FC",
-   "away": "Le Mans",
-   "logo_home": "https://crests.football-data.org/1045.png",
-   "logo_away": "https://crests.football-data.org/535.png",
-   "home_goals": 0,
-   "away_goals": 0
   },
   {
    "league": "FL1",

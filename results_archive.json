@@ -1926,5 +1926,61 @@
   "away": "Real Betis",
   "home_goals": 2,
   "away_goals": 1
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T12:30:00Z",
+  "home": "Aston Villa",
+  "away": "Leeds United",
+  "home_goals": 2,
+  "away_goals": 0
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T15:00:00Z",
+  "home": "Everton",
+  "away": "Sunderland",
+  "home_goals": 0,
+  "away_goals": 2
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T15:00:00Z",
+  "home": "Fulham",
+  "away": "Brighton Hove",
+  "home_goals": 0,
+  "away_goals": 4
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T15:00:00Z",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "home_goals": 1,
+  "away_goals": 0
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T15:00:00Z",
+  "home": "Ipswich Town",
+  "away": "Brentford",
+  "home_goals": 0,
+  "away_goals": 0
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T17:30:00Z",
+  "home": "Hull City",
+  "away": "Liverpool",
+  "home_goals": 1,
+  "away_goals": 1
+ },
+ {
+  "league": "PL",
+  "kickoff_utc": "2026-12-26T20:00:00Z",
+  "home": "Newcastle",
+  "away": "Man City",
+  "home_goals": 1,
+  "away_goals": 2
  }
 ]

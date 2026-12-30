@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T02:31:36Z",
+ "updated_at": "2026-12-30T13:55:29Z",
  "leagues": [
   {
    "code": "PL",
@@ -25,7 +25,7 @@
      "prob_cs_away": 0.182,
      "prob_first_home": 0.519,
      "prob_first_away": 0.431,
-     "prob_no_goal": 0.05,
+     "prob_no_goal": 0.051,
      "prob_1x": 0.681,
      "prob_x2": 0.56,
      "prob_12": 0.759,
@@ -335,7 +335,7 @@
      "away": "Barça",
      "logo_home": "https://crests.football-data.org/80.png",
      "logo_away": "https://crests.football-data.org/81.png",
-     "prob_home": 0.13,
+     "prob_home": 0.129,
      "prob_draw": 0.177,
      "prob_away": 0.693,
      "xg_home": 0.91,
@@ -351,7 +351,7 @@
      "prob_first_away": 0.692,
      "prob_no_goal": 0.039,
      "prob_1x": 0.307,
-     "prob_x2": 0.87,
+     "prob_x2": 0.871,
      "prob_12": 0.823,
      "top_scores": [
       {
@@ -388,9 +388,9 @@
      "away": "Sevilla FC",
      "logo_home": "https://crests.football-data.org/94.png",
      "logo_away": "https://crests.football-data.org/559.png",
-     "prob_home": 0.567,
+     "prob_home": 0.566,
      "prob_draw": 0.215,
-     "prob_away": 0.218,
+     "prob_away": 0.219,
      "xg_home": 2.0,
      "xg_away": 1.17,
      "likely_score": "2-1",
@@ -403,8 +403,8 @@
      "prob_first_home": 0.605,
      "prob_first_away": 0.353,
      "prob_no_goal": 0.042,
-     "prob_1x": 0.782,
-     "prob_x2": 0.433,
+     "prob_1x": 0.781,
+     "prob_x2": 0.434,
      "prob_12": 0.785,
      "top_scores": [
       {

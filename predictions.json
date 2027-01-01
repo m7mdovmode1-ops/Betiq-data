@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:31:52Z",
+ "updated_at": "2027-01-01T14:46:06Z",
  "leagues": [
   {
    "code": "PL",
@@ -76,7 +76,7 @@
      "prob_over35": 0.361,
      "prob_cs_home": 0.325,
      "prob_cs_away": 0.121,
-     "prob_first_home": 0.642,
+     "prob_first_home": 0.641,
      "prob_first_away": 0.312,
      "prob_no_goal": 0.046,
      "prob_1x": 0.824,
@@ -124,7 +124,7 @@
      "xg_away": 0.84,
      "likely_score": "1-0",
      "prob_over25": 0.531,
-     "prob_btts": 0.538,
+     "prob_btts": 0.537,
      "prob_over15": 0.776,
      "prob_over35": 0.307,
      "prob_cs_home": 0.369,
@@ -390,7 +390,7 @@
      "logo_away": "https://crests.football-data.org/559.png",
      "prob_home": 0.567,
      "prob_draw": 0.215,
-     "prob_away": 0.218,
+     "prob_away": 0.219,
      "xg_home": 2.0,
      "xg_away": 1.17,
      "likely_score": "2-1",
@@ -403,7 +403,7 @@
      "prob_first_home": 0.605,
      "prob_first_away": 0.353,
      "prob_no_goal": 0.042,
-     "prob_1x": 0.782,
+     "prob_1x": 0.781,
      "prob_x2": 0.433,
      "prob_12": 0.785,
      "top_scores": [
@@ -452,7 +452,7 @@
      "prob_over15": 0.79,
      "prob_over35": 0.338,
      "prob_cs_home": 0.187,
-     "prob_cs_away": 0.293,
+     "prob_cs_away": 0.292,
      "prob_first_home": 0.37,
      "prob_first_away": 0.574,
      "prob_no_goal": 0.056,
@@ -622,7 +622,7 @@
      "prob_over15": 0.758,
      "prob_over35": 0.273,
      "prob_cs_home": 0.256,
-     "prob_cs_away": 0.306,
+     "prob_cs_away": 0.307,
      "prob_first_home": 0.409,
      "prob_first_away": 0.5,
      "prob_no_goal": 0.09,
@@ -636,7 +636,7 @@
       },
       {
        "score": "0-1",
-       "prob": 0.119
+       "prob": 0.12
       },
       {
        "score": "1-0",
@@ -673,7 +673,7 @@
      "prob_over25": 0.69,
      "prob_btts": 0.679,
      "prob_over15": 0.875,
-     "prob_over35": 0.546,
+     "prob_over35": 0.547,
      "prob_cs_home": 0.215,
      "prob_cs_away": 0.046,
      "prob_first_home": 0.659,
@@ -776,7 +776,7 @@
      "xg_home": 1.03,
      "xg_away": 1.91,
      "likely_score": "1-1",
-     "prob_over25": 0.557,
+     "prob_over25": 0.558,
      "prob_btts": 0.572,
      "prob_over15": 0.793,
      "prob_over35": 0.344,
@@ -937,7 +937,7 @@
      "logo_away": "https://crests.football-data.org/576.png",
      "prob_home": 0.5,
      "prob_draw": 0.251,
-     "prob_away": 0.25,
+     "prob_away": 0.249,
      "xg_home": 1.59,
      "xg_away": 1.05,
      "likely_score": "1-1",
@@ -950,7 +950,7 @@
      "prob_first_home": 0.56,
      "prob_first_away": 0.368,
      "prob_no_goal": 0.072,
-     "prob_1x": 0.75,
+     "prob_1x": 0.751,
      "prob_x2": 0.5,
      "prob_12": 0.749,
      "top_scores": [

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:10:23Z",
+ "updated_at": "2027-01-01T02:31:52Z",
  "leagues": [
   {
    "code": "PL",
@@ -124,7 +124,7 @@
      "xg_away": 0.84,
      "likely_score": "1-0",
      "prob_over25": 0.531,
-     "prob_btts": 0.537,
+     "prob_btts": 0.538,
      "prob_over15": 0.776,
      "prob_over35": 0.307,
      "prob_cs_home": 0.369,
@@ -388,9 +388,9 @@
      "away": "Sevilla FC",
      "logo_home": "https://crests.football-data.org/94.png",
      "logo_away": "https://crests.football-data.org/559.png",
-     "prob_home": 0.566,
+     "prob_home": 0.567,
      "prob_draw": 0.215,
-     "prob_away": 0.219,
+     "prob_away": 0.218,
      "xg_home": 2.0,
      "xg_away": 1.17,
      "likely_score": "2-1",
@@ -403,8 +403,8 @@
      "prob_first_home": 0.605,
      "prob_first_away": 0.353,
      "prob_no_goal": 0.042,
-     "prob_1x": 0.781,
-     "prob_x2": 0.434,
+     "prob_1x": 0.782,
+     "prob_x2": 0.433,
      "prob_12": 0.785,
      "top_scores": [
       {
@@ -452,7 +452,7 @@
      "prob_over15": 0.79,
      "prob_over35": 0.338,
      "prob_cs_home": 0.187,
-     "prob_cs_away": 0.292,
+     "prob_cs_away": 0.293,
      "prob_first_home": 0.37,
      "prob_first_away": 0.574,
      "prob_no_goal": 0.056,
@@ -494,7 +494,7 @@
      "away": "Getafe",
      "logo_home": "https://crests.football-data.org/86.png",
      "logo_away": "https://crests.football-data.org/82.png",
-     "prob_home": 0.776,
+     "prob_home": 0.775,
      "prob_draw": 0.166,
      "prob_away": 0.058,
      "xg_home": 2.11,
@@ -510,7 +510,7 @@
      "prob_first_away": 0.147,
      "prob_no_goal": 0.081,
      "prob_1x": 0.942,
-     "prob_x2": 0.224,
+     "prob_x2": 0.225,
      "prob_12": 0.834,
      "top_scores": [
       {
@@ -622,7 +622,7 @@
      "prob_over15": 0.758,
      "prob_over35": 0.273,
      "prob_cs_home": 0.256,
-     "prob_cs_away": 0.307,
+     "prob_cs_away": 0.306,
      "prob_first_home": 0.409,
      "prob_first_away": 0.5,
      "prob_no_goal": 0.09,
@@ -636,7 +636,7 @@
       },
       {
        "score": "0-1",
-       "prob": 0.12
+       "prob": 0.119
       },
       {
        "score": "1-0",
@@ -664,7 +664,7 @@
      "away": "Frosinone",
      "logo_home": "https://crests.football-data.org/100.png",
      "logo_away": "https://crests.football-data.org/470.png",
-     "prob_home": 0.684,
+     "prob_home": 0.683,
      "prob_draw": 0.151,
      "prob_away": 0.165,
      "xg_home": 3.11,
@@ -673,14 +673,14 @@
      "prob_over25": 0.69,
      "prob_btts": 0.679,
      "prob_over15": 0.875,
-     "prob_over35": 0.547,
+     "prob_over35": 0.546,
      "prob_cs_home": 0.215,
      "prob_cs_away": 0.046,
      "prob_first_home": 0.659,
      "prob_first_away": 0.331,
      "prob_no_goal": 0.009,
      "prob_1x": 0.835,
-     "prob_x2": 0.316,
+     "prob_x2": 0.317,
      "prob_12": 0.849,
      "top_scores": [
       {
@@ -721,7 +721,7 @@
      "prob_draw": 0.22,
      "prob_away": 0.522,
      "xg_home": 1.31,
-     "xg_away": 1.95,
+     "xg_away": 1.94,
      "likely_score": "1-1",
      "prob_over25": 0.586,
      "prob_btts": 0.611,
@@ -776,7 +776,7 @@
      "xg_home": 1.03,
      "xg_away": 1.91,
      "likely_score": "1-1",
-     "prob_over25": 0.558,
+     "prob_over25": 0.557,
      "prob_btts": 0.572,
      "prob_over15": 0.793,
      "prob_over35": 0.344,
@@ -937,7 +937,7 @@
      "logo_away": "https://crests.football-data.org/576.png",
      "prob_home": 0.5,
      "prob_draw": 0.251,
-     "prob_away": 0.249,
+     "prob_away": 0.25,
      "xg_home": 1.59,
      "xg_away": 1.05,
      "likely_score": "1-1",
@@ -950,7 +950,7 @@
      "prob_first_home": 0.56,
      "prob_first_away": 0.368,
      "prob_no_goal": 0.072,
-     "prob_1x": 0.751,
+     "prob_1x": 0.75,
      "prob_x2": 0.5,
      "prob_12": 0.749,
      "top_scores": [

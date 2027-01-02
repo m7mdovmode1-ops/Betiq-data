@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T02:29:40Z",
+ "updated_at": "2027-01-02T13:20:25Z",
  "leagues": [
   {
    "code": "PL",
@@ -59,59 +59,6 @@
      }
     },
     {
-     "kickoff_utc": "2027-01-02T12:30:00Z",
-     "home": "Brighton Hove",
-     "away": "Man United",
-     "logo_home": "https://crests.football-data.org/397.png",
-     "logo_away": "https://crests.football-data.org/66.png",
-     "prob_home": 0.619,
-     "prob_draw": 0.206,
-     "prob_away": 0.175,
-     "xg_home": 2.06,
-     "xg_away": 1.0,
-     "likely_score": "2-1",
-     "prob_over25": 0.569,
-     "prob_btts": 0.574,
-     "prob_over15": 0.801,
-     "prob_over35": 0.361,
-     "prob_cs_home": 0.326,
-     "prob_cs_away": 0.121,
-     "prob_first_home": 0.642,
-     "prob_first_away": 0.311,
-     "prob_no_goal": 0.047,
-     "prob_1x": 0.825,
-     "prob_x2": 0.381,
-     "prob_12": 0.794,
-     "top_scores": [
-      {
-       "score": "2-1",
-       "prob": 0.099
-      },
-      {
-       "score": "2-0",
-       "prob": 0.099
-      },
-      {
-       "score": "1-1",
-       "prob": 0.096
-      }
-     ],
-     "form_home": "DWWWD",
-     "form_away": "WWLLW",
-     "table_home": {
-      "pos": 3,
-      "pts": 34,
-      "played": 18,
-      "gd": 25
-     },
-     "table_away": {
-      "pos": 15,
-      "pts": 17,
-      "played": 18,
-      "gd": -10
-     }
-    },
-    {
      "kickoff_utc": "2027-01-03T16:30:00Z",
      "home": "Man City",
      "away": "Tottenham",
@@ -125,7 +72,7 @@
      "likely_score": "1-0",
      "prob_over25": 0.531,
      "prob_btts": 0.537,
-     "prob_over15": 0.776,
+     "prob_over15": 0.775,
      "prob_over35": 0.307,
      "prob_cs_home": 0.37,
      "prob_cs_away": 0.153,
@@ -172,7 +119,7 @@
      "logo_away": "https://crests.football-data.org/67.png",
      "prob_home": 0.478,
      "prob_draw": 0.219,
-     "prob_away": 0.302,
+     "prob_away": 0.303,
      "xg_home": 1.94,
      "xg_away": 1.52,
      "likely_score": "1-1",
@@ -185,7 +132,7 @@
      "prob_first_home": 0.544,
      "prob_first_away": 0.424,
      "prob_no_goal": 0.031,
-     "prob_1x": 0.698,
+     "prob_1x": 0.697,
      "prob_x2": 0.522,
      "prob_12": 0.781,
      "top_scores": [
@@ -322,6 +269,59 @@
       "played": 18,
       "gd": -21
      }
+    },
+    {
+     "kickoff_utc": "2027-01-02T15:00:00Z",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "logo_home": "https://crests.football-data.org/402.png",
+     "logo_away": "https://crests.football-data.org/354.png",
+     "prob_home": 0.663,
+     "prob_draw": 0.189,
+     "prob_away": 0.148,
+     "xg_home": 2.23,
+     "xg_away": 0.95,
+     "likely_score": "2-0",
+     "prob_over25": 0.58,
+     "prob_btts": 0.573,
+     "prob_over15": 0.808,
+     "prob_over35": 0.376,
+     "prob_cs_home": 0.338,
+     "prob_cs_away": 0.104,
+     "prob_first_home": 0.672,
+     "prob_first_away": 0.287,
+     "prob_no_goal": 0.041,
+     "prob_1x": 0.852,
+     "prob_x2": 0.337,
+     "prob_12": 0.811,
+     "top_scores": [
+      {
+       "score": "2-0",
+       "prob": 0.103
+      },
+      {
+       "score": "2-1",
+       "prob": 0.098
+      },
+      {
+       "score": "1-0",
+       "prob": 0.092
+      }
+     ],
+     "form_home": "WDLWD",
+     "form_away": "LDDWD",
+     "table_home": {
+      "pos": 6,
+      "pts": 29,
+      "played": 18,
+      "gd": 14
+     },
+     "table_away": {
+      "pos": 19,
+      "pts": 13,
+      "played": 18,
+      "gd": -18
+     }
     }
    ]
   },
@@ -436,59 +436,6 @@
      }
     },
     {
-     "kickoff_utc": "2027-01-02T13:00:00Z",
-     "home": "Rayo Vallecano",
-     "away": "Atleti",
-     "logo_home": "https://crests.football-data.org/87.png",
-     "logo_away": "https://crests.football-data.org/78.png",
-     "prob_home": 0.245,
-     "prob_draw": 0.235,
-     "prob_away": 0.52,
-     "xg_home": 1.13,
-     "xg_away": 1.76,
-     "likely_score": "1-1",
-     "prob_over25": 0.553,
-     "prob_btts": 0.578,
-     "prob_over15": 0.79,
-     "prob_over35": 0.338,
-     "prob_cs_home": 0.187,
-     "prob_cs_away": 0.292,
-     "prob_first_home": 0.37,
-     "prob_first_away": 0.574,
-     "prob_no_goal": 0.056,
-     "prob_1x": 0.48,
-     "prob_x2": 0.755,
-     "prob_12": 0.765,
-     "top_scores": [
-      {
-       "score": "1-1",
-       "prob": 0.111
-      },
-      {
-       "score": "0-1",
-       "prob": 0.098
-      },
-      {
-       "score": "1-2",
-       "prob": 0.097
-      }
-     ],
-     "form_home": "WLLWW",
-     "form_away": "WDLLW",
-     "table_home": {
-      "pos": 11,
-      "pts": 21,
-      "played": 17,
-      "gd": -11
-     },
-     "table_away": {
-      "pos": 3,
-      "pts": 38,
-      "played": 18,
-      "gd": 17
-     }
-    },
-    {
      "kickoff_utc": "2027-01-03T15:15:00Z",
      "home": "Real Madrid",
      "away": "Getafe",
@@ -593,6 +540,59 @@
       "played": 17,
       "gd": 3
      }
+    },
+    {
+     "kickoff_utc": "2027-01-03T17:30:00Z",
+     "home": "Santander",
+     "away": "Athletic",
+     "logo_home": "https://crests.football-data.org/5335.png",
+     "logo_away": "https://crests.football-data.org/77.png",
+     "prob_home": 0.299,
+     "prob_draw": 0.219,
+     "prob_away": 0.482,
+     "xg_home": 1.5,
+     "xg_away": 1.95,
+     "likely_score": "1-1",
+     "prob_over25": 0.602,
+     "prob_btts": 0.631,
+     "prob_over15": 0.822,
+     "prob_over35": 0.409,
+     "prob_cs_home": 0.163,
+     "prob_cs_away": 0.205,
+     "prob_first_home": 0.421,
+     "prob_first_away": 0.547,
+     "prob_no_goal": 0.032,
+     "prob_1x": 0.518,
+     "prob_x2": 0.701,
+     "prob_12": 0.781,
+     "top_scores": [
+      {
+       "score": "1-1",
+       "prob": 0.093
+      },
+      {
+       "score": "1-2",
+       "prob": 0.09
+      },
+      {
+       "score": "2-1",
+       "prob": 0.07
+      }
+     ],
+     "form_home": "LDLWW",
+     "form_away": "WDWDW",
+     "table_home": {
+      "pos": 12,
+      "pts": 21,
+      "played": 17,
+      "gd": -15
+     },
+     "table_away": {
+      "pos": 6,
+      "pts": 27,
+      "played": 17,
+      "gd": 10
+     }
     }
    ]
   },
@@ -690,7 +690,7 @@
       },
       {
        "score": "0-1",
-       "prob": 0.119
+       "prob": 0.12
       },
       {
        "score": "1-0",
@@ -721,7 +721,7 @@
      "prob_home": 0.683,
      "prob_draw": 0.151,
      "prob_away": 0.165,
-     "xg_home": 3.1,
+     "xg_home": 3.11,
      "xg_away": 1.56,
      "likely_score": "3-1",
      "prob_over25": 0.69,
@@ -781,7 +781,7 @@
      "prob_btts": 0.611,
      "prob_over15": 0.812,
      "prob_over35": 0.385,
-     "prob_cs_home": 0.163,
+     "prob_cs_home": 0.164,
      "prob_cs_away": 0.245,
      "prob_first_home": 0.388,
      "prob_first_away": 0.574,
@@ -824,13 +824,13 @@
      "away": "Lazio",
      "logo_home": "https://crests.football-data.org/99.png",
      "logo_away": "https://crests.football-data.org/110.png",
-     "prob_home": 0.199,
+     "prob_home": 0.2,
      "prob_draw": 0.221,
      "prob_away": 0.58,
      "xg_home": 1.03,
      "xg_away": 1.91,
      "likely_score": "1-1",
-     "prob_over25": 0.557,
+     "prob_over25": 0.558,
      "prob_btts": 0.572,
      "prob_over15": 0.793,
      "prob_over35": 0.344,
@@ -840,7 +840,7 @@
      "prob_first_away": 0.616,
      "prob_no_goal": 0.053,
      "prob_1x": 0.42,
-     "prob_x2": 0.801,
+     "prob_x2": 0.8,
      "prob_12": 0.779,
      "top_scores": [
       {
@@ -990,7 +990,7 @@
      "logo_home": "https://crests.football-data.org/521.png",
      "logo_away": "https://crests.football-data.org/576.png",
      "prob_home": 0.5,
-     "prob_draw": 0.25,
+     "prob_draw": 0.251,
      "prob_away": 0.25,
      "xg_home": 1.59,
      "xg_away": 1.05,
@@ -1006,7 +1006,7 @@
      "prob_no_goal": 0.072,
      "prob_1x": 0.75,
      "prob_x2": 0.5,
-     "prob_12": 0.75,
+     "prob_12": 0.749,
      "top_scores": [
       {
        "score": "1-1",
@@ -1449,16 +1449,6 @@
    "logo_away": "https://crests.football-data.org/62.png",
    "home_goals": 3,
    "away_goals": 1
-  },
-  {
-   "league": "PD",
-   "kickoff_utc": "2026-12-12T13:00:00Z",
-   "home": "Levante",
-   "away": "Alavés",
-   "logo_home": "https://crests.football-data.org/88.png",
-   "logo_away": "https://crests.football-data.org/263.png",
-   "home_goals": 3,
-   "away_goals": 3
   },
   {
    "league": "PD",
